@@ -1,0 +1,1350 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f5e6de">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAGNElEQVR4nO2dMbLbOAxA+XfS5BLb5zBpc5Y9Qs6SNodJnwP8MqkyswVnNBrFsCUSAAHovTLjL0PAI0hTdPz259d7A3jEP6sDgLggB4ggB4ggB4ggB4ggB4ggB4ggB4ggB4ggB4ggB4ggB4ggB4ggB4ggB4ggB4ggB4h8WB3AKX5//7E6BH0+fv60OoQXvMU8JljShifEFCWWHHdz4iFxRIkiB1ociKDIYjlw4jlrFVkmB1qcZ5Uia+TAjAH8FfGWAy0m8VTEdRMMM+bxzKGfHJihhVsmPaYVtLDAYX4xlwMzTDFVxHZawQxrTDNsKAdm+GCXZys5MMMTo2ybyIEZ/ljknMM+IKIvB21jFeqZV5YDM9aim39NOTAjAopVYM0BImpy0DbioFULHTkwoyRMKzVRGa4KctA2YjJflxxfarLj+VPNm3t/RznOP+bev/KGosye50iUMq2jD4luuc3d9S06h+6JmH61XIqMMbUgTZEgo7NSEb6RdoaZGlXuHNb1K99Cyu5zuI3sLC1kgHE5Io8Y54IF92O4UgU7x5JSBfdjjGpyLCxSPT9KybG8PMsD0KWOHEEKEyQMFQbliLYaDVWSUMF0xupVp3OAOhXkCDhSA4Y0QHo5wpYhbGDnSS8H2JFbjuCjM3h4L8ktB5iCHCCSWI4UTTtFkBKJ5QBrkANEkANEssqRaC5PFOqBrHKAA8gBIsgBIsgBIsgBIsgBIsgBIsgBIsgBIlnliHb8/QmJQj2QVQ5wADlABDlAJLEcKebyFEFKJJYDrEEOEMktR/CmHTy8l+SWA0xJL0fY0Rk2sPOkl6OFLEPAkAaoIAcYUUSOUCM1VDAzFJGjhSlJkDBUqCNHC1CY5QHoUkqOtrQ8xcxo9eRoi4pUz4xWUo7mXqqSZrSqcjTHglU1o9X+vZVeNrvvMRfWolO2c2wYlbC8Ga1259jQbSF30KJzCzk6W1HHLLmPExs3kmNjX2Z+dPgJd5Rjz83L/5yyckgtIZoNkeOsJsfL9cT2grXZTxFnETkG1phLsp8lzk6FfY7Jz6hZfoHW/38lTC+HSsoc8p4lzj1ZpxX1NNn99rhuqJ6zTMrOYTeAjJyzwKGLeHeOj58/TSpvnRSVoenT/+eT+RxXOXrKrG+pI73F+bINx3nJjJk4rdP49ufX+8CfDYR1uNv5Kzzk/GVPlvBqnOqX1dolG2hmTnI8jEy3kHajPGCcRkPrgIccL8OanwJ81jGTcWoF6TDZdczlcFiaqUy91nFqBTl8nYEbNP8oa7po+v39h9b1reMMdZ2TeOxzZDmolyVON5w+ymY5qJclTh9cd0hVkrVwj8T/Imvx3j6fTFmWb6MUMKMtefA2cNB3INc/v357+O///vfl6psGj9MOvx3SJygelZNy/TcD2c8S50Mi7nP4cD7Xf+M5RhfGGXGfw4GZjM//udsbucW5kV4OlZQ55D1LnHuyTitGabKYYoKE6jetrP0JbrsBpH7lIKGO1Wuwc7TR5vHz67fJ0enWWmfijBbkmByu+xw9ZfN+nEF6i/NlG47zkhkzcVqn0a9zHO524MZ083WyhFfjVL+syi6Z97TSrvjx8A51C2k3ygPG6WBG85HjZcrmpwCfdcxknFpBOnxO6ZjL4bA0U5l6rePUClJx1/8lITrHMLorsixxXmVYjqkd0pPvapQa9ctmifMSMztSU52jXfzMojU0rdOdJc4zzMgx+2zl0nurJGvhHon/RSaZ3Mj2fvA2mTK3jGeJ05TZaaUzvJV+8pVrc50lzgPzz79WyrER+ajcnixxdqLI0QI8xIc9Ko/N0x/2ATvU5Fh7wgP2aNWCzlENxVGqKQfNoxjKnQM/1qKbf/1pBT9WoZ55kzUHfvhjkXMWpBUwGo1WctA8CmDYOfDDB7s8q22fS7Ctbof18DNfc9A/jHBIrHnn2KCFKOIz5Pw+rdBCtHDLpF/n6NA/ZnAeYN5ydFBkAP/Wu0aODoqcZNWMvFKOhh+vWLtQWyzHBpYciLB+jyJHB0VaDC06seTYuJslcYTYE1SOAyVdiSnEnhxywBI4zwEiyAEiyAEiyAEiyAEiyAEiyAEiyAEiyAEiyAEiyAEiyAEiyAEiyAEiyAEiyAEi/wORCg95bS8/mgAAAABJRU5ErkJggg==">
+<meta name="apple-mobile-web-app-title" content="Roteiro Rio">
+<title>Roteiro Rio de Janeiro</title>
+<style>
+/* ===== Paleta rosa bebê + creme (validada p/ contraste e daltonismo) ===== */
+:root{
+  color-scheme: light;
+  --surface-1:#fdf6ee; --plane:#f5e6de; --card:#fdf6ee; --soft:#fbe6ee; --soft-2:#f7d8e4;
+  --ink:#3a2c30; --ink-2:#6b565c; --muted:#967f85;
+  --grid:#eddcd6; --axis:#ddc7c2; --ring:rgba(58,44,48,0.12);
+  --pri-bg:#f4a9c5; --pri-ink:#4a2530; --pri-strong:#d6316f;
+  --s1:#d6316f; --s2:#8b5cf0; --s3:#c99000; --s4:#4457c8;
+  --s5:#0d8f6a; --s6:#7b3fc4; --s7:#e0761d; --s8:#b8388c;
+  --ch-in:#4457c8; --ch-out:#d6316f; --ch-card:#7b3fc4; --ch-fac:#c99000;
+  --good:#1f8a5a; --good-txt:#136b45; --warn:#c98a00; --serious:#d9722f; --crit:#c9304a;
+  --seq-100:#fadfe9; --seq-250:#f4a9c5; --seq-450:#d6316f;
+  --shadow:0 1px 2px rgba(120,70,90,.06), 0 6px 18px rgba(120,70,90,.08);
+  --r:16px;
+}
+@media (prefers-color-scheme: dark){
+  :root:where(:not([data-theme="light"])){
+    color-scheme: dark;
+    --surface-1:#241c1e; --plane:#191315; --card:#241c1e; --soft:#33272b; --soft-2:#3d2e33;
+    --ink:#f8ece7; --ink-2:#d6c3c8; --muted:#a49196;
+    --grid:#362a2d; --axis:#453538; --ring:rgba(248,236,231,0.13);
+    --pri-bg:#e3548c; --pri-ink:#2a161d; --pri-strong:#ef7ba8;
+    --s1:#dc3372; --s2:#8b5cef; --s3:#a67600; --s4:#576ffa;
+    --s5:#0e9770; --s6:#9950f2; --s7:#c06417; --s8:#cc3f9c;
+    --ch-in:#576ffa; --ch-out:#dc3372; --ch-card:#9950f2; --ch-fac:#a67600;
+    --good:#3cbf85; --good-txt:#3cbf85; --warn:#e8b64a; --serious:#ef9257; --crit:#ef6a80;
+    --seq-100:#3d2731; --seq-250:#8a3358; --seq-450:#e3548c;
+    --shadow:0 1px 2px rgba(0,0,0,.45), 0 6px 18px rgba(0,0,0,.35);
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme: dark;
+  --surface-1:#241c1e; --plane:#191315; --card:#241c1e; --soft:#33272b; --soft-2:#3d2e33;
+  --ink:#f8ece7; --ink-2:#d6c3c8; --muted:#a49196;
+  --grid:#362a2d; --axis:#453538; --ring:rgba(248,236,231,0.13);
+  --pri-bg:#e3548c; --pri-ink:#2a161d; --pri-strong:#ef7ba8;
+  --s1:#dc3372; --s2:#8b5cef; --s3:#a67600; --s4:#576ffa;
+  --s5:#0e9770; --s6:#9950f2; --s7:#c06417; --s8:#cc3f9c;
+  --ch-in:#576ffa; --ch-out:#dc3372; --ch-card:#9950f2; --ch-fac:#a67600;
+  --good:#3cbf85; --good-txt:#3cbf85; --warn:#e8b64a; --serious:#ef9257; --crit:#ef6a80;
+  --seq-100:#3d2731; --seq-250:#8a3358; --seq-450:#e3548c;
+  --shadow:0 1px 2px rgba(0,0,0,.45), 0 6px 18px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  background:var(--plane); color:var(--ink);
+  font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;
+  padding-bottom:calc(76px + env(safe-area-inset-bottom));
+  overscroll-behavior-y:contain;
+}
+h1,h2,h3{margin:0;font-weight:650;letter-spacing:-.01em}
+button{font:inherit;color:inherit}
+input,select,textarea{font:inherit}
+
+/* ---------- top bar ---------- */
+header{
+  position:sticky;top:0;z-index:40;background:linear-gradient(180deg,var(--soft),var(--card));
+  border-bottom:1px solid var(--ring);
+  padding:calc(8px + env(safe-area-inset-top)) 12px 8px;
+}
+.hrow{display:flex;align-items:center;gap:8px}
+.brand{font-size:15px;font-weight:700;flex:1;display:flex;align-items:center;gap:7px;min-width:0}
+.brand span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.iconbtn{
+  background:var(--plane);border:1px solid var(--ring);border-radius:10px;
+  width:36px;height:36px;display:grid;place-items:center;cursor:pointer;flex:0 0 auto;font-size:16px
+}
+.iconbtn:active{transform:scale(.94)}
+.monthnav{display:flex;align-items:center;gap:4px;margin-top:8px}
+.monthnav .lbl{
+  flex:1;text-align:center;font-weight:650;font-size:14px;padding:7px 4px;
+  background:var(--plane);border:1px solid var(--ring);border-radius:10px;cursor:pointer
+}
+.monthnav .lbl small{display:block;font-weight:500;color:var(--muted);font-size:11px}
+
+/* ---------- layout ---------- */
+main{padding:12px 12px 24px;max-width:760px;margin:0 auto}
+.card{
+  background:var(--card);border:1px solid var(--ring);border-radius:var(--r);
+  padding:14px;margin-bottom:12px;box-shadow:var(--shadow)
+}
+.card>.chead{display:flex;align-items:center;gap:8px;margin:-2px 0 10px}
+.chead h2{font-size:14px;flex:1}
+.chead .sub{font-size:12px;color:var(--muted);font-weight:500}
+.hint{font-size:12px;color:var(--muted);margin:6px 0 0}
+.sechead{display:flex;align-items:center;gap:8px;margin:18px 2px 8px}
+.sechead h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);flex:1}
+
+/* hero */
+.hero{text-align:center;padding:6px 0 2px}
+.hero .lbl{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.hero .val{font-size:40px;font-weight:700;letter-spacing:-.03em;line-height:1.1;margin-top:4px}
+.hero .val.neg{color:var(--crit)}
+.hero .val.pos{color:var(--good-txt)}
+.hero .val.zero{color:var(--ink)}
+.hero .delta{font-size:12.5px;color:var(--ink-2);margin-top:5px}
+
+/* tiles */
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tile{background:var(--card);border:1px solid var(--ring);border-radius:12px;padding:11px 12px;box-shadow:var(--shadow)}
+.tile .lbl{font-size:11.5px;color:var(--muted);display:flex;align-items:center;gap:5px}
+.tile .val{font-size:19px;font-weight:650;letter-spacing:-.02em;margin-top:3px}
+.tile .sub{font-size:11.5px;color:var(--ink-2);margin-top:2px}
+.dot{width:9px;height:9px;border-radius:50%;flex:0 0 auto;display:inline-block}
+
+/* meter */
+.meter{height:9px;border-radius:99px;background:var(--seq-100);overflow:hidden;margin-top:8px}
+.meter>i{display:block;height:100%;border-radius:99px;background:var(--seq-450);transition:width .35s}
+.meter.w>i{background:var(--warn)} .meter.d>i{background:var(--crit)}
+
+/* lists */
+.list{margin:0;padding:0;list-style:none}
+.row{
+  display:flex;align-items:center;gap:10px;padding:10px 2px;border-bottom:1px solid var(--grid);cursor:pointer
+}
+.row:last-child{border-bottom:0}
+.row .ic{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;font-size:16px;flex:0 0 auto;background:var(--soft)}
+.row .mid{flex:1;min-width:0}
+.row .t{display:block;font-size:14px;font-weight:550;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .s{display:block;font-size:11.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .v{font-size:14.5px;font-weight:650;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.row .v small{display:block;font-size:11px;font-weight:500;color:var(--muted)}
+.row.wrap .t{white-space:normal;overflow:visible;line-height:1.35}
+.empty{text-align:center;color:var(--muted);font-size:13px;padding:18px 8px}
+
+/* pills / badges */
+.badge{font-size:10.5px;font-weight:600;padding:2px 7px;border-radius:99px;border:1px solid var(--ring);color:var(--ink-2);white-space:nowrap}
+.badge.ok{color:var(--good-txt);border-color:color-mix(in srgb,var(--good) 40%,transparent)}
+.badge.pend{color:var(--crit);border-color:color-mix(in srgb,var(--crit) 40%,transparent)}
+.badge.fix{color:var(--s6);border-color:color-mix(in srgb,var(--s6) 40%,transparent)}
+
+/* buttons */
+.btn{
+  border:1px solid var(--ring);background:var(--card);border-radius:11px;padding:10px 13px;
+  font-weight:600;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;gap:7px;justify-content:center
+}
+.btn:active{transform:scale(.97)}
+.btn.pri{background:var(--pri-bg);color:var(--pri-ink);border-color:transparent;box-shadow:0 2px 8px rgba(214,49,111,.20)}
+.btn.dan{color:var(--crit)}
+.btn.sm{padding:7px 10px;font-size:12.5px;border-radius:9px}
+.btn.full{width:100%}
+.btnrow{display:flex;gap:8px;flex-wrap:wrap}
+.fab{
+  position:fixed;right:14px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:45;
+  width:58px;height:58px;border-radius:50%;background:var(--pri-bg);color:var(--pri-ink);border:0;font-size:30px;
+  box-shadow:0 6px 20px rgba(214,49,111,.35);cursor:pointer;display:grid;place-items:center;line-height:1
+}
+.fab:active{transform:scale(.93)}
+
+/* segmented */
+.seg{display:flex;gap:4px;background:var(--plane);border:1px solid var(--ring);border-radius:11px;padding:3px;overflow-x:auto}
+.seg button{flex:1;border:0;background:transparent;padding:8px 10px;border-radius:8px;font-size:12.5px;font-weight:600;color:var(--muted);cursor:pointer;white-space:nowrap}
+.seg button[aria-selected="true"]{background:var(--card);color:var(--ink);box-shadow:var(--shadow)}
+
+/* bottom nav */
+nav.tabs{
+  position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--card);
+  border-top:1px solid var(--ring);display:flex;padding:6px 2px calc(6px + env(safe-area-inset-bottom));
+  backdrop-filter:saturate(180%) blur(10px)
+}
+nav.tabs button{
+  flex:1;border:0;background:transparent;display:grid;justify-items:center;gap:2px;
+  padding:4px 2px;font-size:10px;font-weight:600;color:var(--muted);cursor:pointer
+}
+nav.tabs button b{font-size:19px;font-weight:400;line-height:1.1}
+nav.tabs button[aria-selected="true"]{color:var(--pri-strong)}
+
+/* forms / modal */
+.sheet{position:fixed;inset:0;z-index:100;display:none}
+.sheet.on{display:block}
+.sheet .bd{position:absolute;inset:0;background:rgba(0,0,0,.45)}
+.sheet .pn{
+  position:absolute;left:0;right:0;bottom:0;max-height:92vh;overflow-y:auto;background:var(--card);
+  border-radius:18px 18px 0 0;padding:14px 14px calc(20px + env(safe-area-inset-bottom));
+  animation:up .2s ease-out
+}
+@keyframes up{from{transform:translateY(20px);opacity:.6}to{transform:none;opacity:1}}
+@media(min-width:700px){.sheet .pn{left:50%;bottom:auto;top:50%;transform:translate(-50%,-50%);width:560px;border-radius:16px;max-height:88vh}
+@keyframes up{from{opacity:0}to{opacity:1}}}
+.sheet h3{font-size:16px;margin-bottom:2px}
+.sheet .grab{width:38px;height:4px;border-radius:9px;background:var(--axis);margin:0 auto 10px}
+.f{margin-top:11px}
+.f label{display:block;font-size:12px;font-weight:600;color:var(--ink-2);margin-bottom:5px}
+.f input,.f select,.f textarea{
+  width:100%;padding:11px 12px;border:1px solid var(--ring);border-radius:11px;
+  background:var(--plane);color:var(--ink);outline:none
+}
+.f input:focus,.f select:focus{border-color:var(--pri-strong);box-shadow:0 0 0 3px var(--soft)}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.f3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.chk{display:flex;align-items:center;gap:9px;margin-top:12px;font-size:14px;font-weight:550}
+.chk input{width:20px;height:20px;accent-color:var(--pri-strong)}
+.calcout{font-size:12.5px;color:var(--ink-2);background:var(--plane);border:1px solid var(--ring);border-radius:10px;padding:9px 11px;margin-top:11px}
+
+/* chips */
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.chip{border:1px solid var(--ring);background:var(--plane);border-radius:99px;padding:6px 11px;font-size:12.5px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--pri-bg);color:var(--pri-ink);border-color:transparent}
+
+/* charts */
+.chart{width:100%;display:block;touch-action:pan-y}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:10px}
+.legend div{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--ink-2)}
+.tip{
+  position:fixed;z-index:200;pointer-events:none;background:var(--card);color:var(--ink);
+  border:1px solid var(--ring);border-radius:9px;padding:7px 9px;font-size:12px;box-shadow:var(--shadow);
+  display:none;max-width:210px
+}
+.tip b{display:block;font-size:12.5px;margin-bottom:2px}
+table.tbl{width:100%;border-collapse:collapse;font-size:12.5px}
+table.tbl th,table.tbl td{text-align:left;padding:6px 4px;border-bottom:1px solid var(--grid)}
+table.tbl td.n,table.tbl th.n{text-align:right;font-variant-numeric:tabular-nums}
+details.tv{margin-top:10px}
+details.tv summary{font-size:12px;color:var(--muted);cursor:pointer}
+.toast{
+  position:fixed;left:50%;transform:translateX(-50%);bottom:calc(94px + env(safe-area-inset-bottom));
+  background:var(--ink);color:var(--plane);padding:10px 16px;border-radius:99px;font-size:13px;font-weight:600;
+  z-index:300;opacity:0;transition:opacity .2s,transform .2s;pointer-events:none
+}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(-6px)}
+.warnbox{background:color-mix(in srgb,var(--warn) 14%,var(--card));border:1px solid color-mix(in srgb,var(--warn) 45%,transparent);border-radius:11px;padding:10px 12px;font-size:12.5px;margin-top:10px}
+.dangerbox{background:color-mix(in srgb,var(--crit) 12%,var(--card));border:1px solid color-mix(in srgb,var(--crit) 40%,transparent);border-radius:11px;padding:10px 12px;font-size:12.5px;margin-top:10px}
+.okbox{background:color-mix(in srgb,var(--good) 12%,var(--card));border:1px solid color-mix(in srgb,var(--good) 35%,transparent);border-radius:11px;padding:10px 12px;font-size:12.5px;margin-top:10px}
+.kv{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid var(--grid);font-size:13.5px}
+.kv:last-child{border-bottom:0}
+.kv b{font-variant-numeric:tabular-nums}
+.swipe{overflow-x:auto;-webkit-overflow-scrolling:touch}
+/* ---------- linha do tempo do dia ---------- */
+.tl{position:relative;margin:0;padding:0;list-style:none}
+.tl:before{content:"";position:absolute;left:52px;top:6px;bottom:6px;width:2px;background:var(--grid)}
+.tl li{position:relative;display:flex;gap:10px;padding:0 0 4px 0}
+.tl .hora{width:44px;flex:0 0 44px;text-align:right;font-size:12px;font-weight:700;color:var(--ink-2);padding-top:13px;font-variant-numeric:tabular-nums}
+.tl .hora small{display:block;font-weight:500;font-size:10.5px;color:var(--muted)}
+.tl .pin{position:relative;z-index:1;width:34px;height:34px;flex:0 0 34px;border-radius:50%;display:grid;place-items:center;
+  background:var(--soft);border:2px solid var(--card);font-size:16px;margin-top:8px}
+.tl .box{flex:1;min-width:0;background:var(--card);border:1px solid var(--ring);border-radius:13px;padding:10px 12px;margin:4px 0 8px;box-shadow:var(--shadow);cursor:pointer}
+.tl .box.feito{opacity:.62}
+.tl .box.feito .tt{text-decoration:line-through}
+.tl .tt{font-size:14.5px;font-weight:650;display:flex;gap:6px;align-items:flex-start}
+.tl .tt span{flex:1;min-width:0}
+.tl .meta{font-size:11.5px;color:var(--muted);margin-top:3px;display:flex;flex-wrap:wrap;gap:4px 9px}
+.tl .nota{font-size:12px;color:var(--ink-2);margin-top:6px;background:var(--plane);border-radius:9px;padding:6px 9px;border:1px solid var(--ring)}
+.tl .badges{display:flex;gap:5px;flex-wrap:wrap;margin-top:7px}
+.desloc{display:flex;align-items:center;gap:7px;margin:0 0 4px 106px;font-size:11.5px;color:var(--muted)}
+.desloc b{color:var(--ink-2);font-weight:600}
+.conflito{margin:0 0 6px 106px;font-size:11.5px;color:var(--crit);font-weight:600}
+.daynav{display:flex;gap:6px;overflow-x:auto;padding:2px 0 8px;-webkit-overflow-scrolling:touch}
+.daynav button{flex:0 0 auto;border:1px solid var(--ring);background:var(--card);border-radius:12px;padding:7px 11px;
+  font-size:12px;font-weight:600;color:var(--ink-2);cursor:pointer;text-align:center;line-height:1.25}
+.daynav button b{display:block;font-size:15px;color:var(--ink)}
+.daynav button[aria-selected="true"]{background:var(--pri-bg);border-color:transparent;color:var(--pri-ink)}
+.daynav button[aria-selected="true"] b{color:var(--pri-ink)}
+.sun{display:flex;gap:14px;justify-content:center;font-size:11.5px;color:var(--muted);margin-top:4px}
+.pill{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--ring);background:var(--plane);
+  border-radius:99px;padding:3px 9px;font-size:11px;font-weight:600;color:var(--ink-2)}
+.pill.free{color:var(--good-txt);border-color:color-mix(in srgb,var(--good) 35%,transparent)}
+.pill.pago{color:var(--s6);border-color:color-mix(in srgb,var(--s6) 35%,transparent)}
+.pill.op{color:var(--warn)}
+.lugar{display:flex;gap:10px;padding:11px 2px;border-bottom:1px solid var(--grid);cursor:pointer;align-items:flex-start}
+.lugar:last-child{border-bottom:0}
+.lugar .ic{width:36px;height:36px;border-radius:11px;background:var(--soft);display:grid;place-items:center;font-size:17px;flex:0 0 auto}
+.lugar .mid{flex:1;min-width:0}
+.lugar .t{display:block;font-size:14px;font-weight:600;line-height:1.3}
+.lugar .s{display:block;font-size:11.5px;color:var(--muted);margin-top:3px}
+.lugar .d{display:block;font-size:12px;color:var(--ink-2);margin-top:6px;line-height:1.4}
+.mapbtn{font-size:11.5px;font-weight:600;color:var(--pri-strong);text-decoration:none}
+
+</style>
+</head>
+<body>
+<header>
+  <div class="hrow">
+    <div class="brand">🌴 <span id="brandName">Roteiro Rio</span></div>
+    <button class="iconbtn" id="btnTheme" title="Tema">🌓</button>
+    <button class="iconbtn" id="btnBackup" title="Backup">☁️</button>
+  </div>
+  <div class="monthnav">
+    <button class="iconbtn" id="dPrev">‹</button>
+    <button class="lbl" id="dLbl">—<small>toque para ver a viagem toda</small></button>
+    <button class="iconbtn" id="dNext">›</button>
+  </div>
+</header>
+
+<main id="view"></main>
+<button class="fab" id="fab">+</button>
+
+<nav class="tabs" id="nav">
+  <button data-tab="dia" aria-selected="true"><b>📅</b>Roteiro</button>
+  <button data-tab="lugares"><b>📍</b>Lugares</button>
+  <button data-tab="grana"><b>💰</b>Grana</button>
+  <button data-tab="prep"><b>🎒</b>Preparar</button>
+  <button data-tab="mais"><b>⚙️</b>Mais</button>
+</nav>
+
+<div class="sheet" id="sheet"><div class="bd" data-close="1"></div><div class="pn" id="sheetPn"></div></div>
+<div class="tip" id="tip"></div>
+<div class="toast" id="toast"></div>
+
+<script>
+"use strict";
+/* =====================================================================
+   ROTEIRO RIO DE JANEIRO — 100% offline, salva no próprio aparelho
+   ===================================================================== */
+const KEY="roteiro_rio_v1";
+const mem={};
+const store={ get(k){try{return localStorage.getItem(k)}catch(e){return mem[k]??null}},
+              set(k,v){try{localStorage.setItem(k,v)}catch(e){mem[k]=v}} };
+
+const TIPOS={
+  praia:{i:"🏖️",n:"Praia",c:0}, passeio:{i:"🎡",n:"Passeio",c:1}, trilha:{i:"🥾",n:"Trilha/mirante",c:2},
+  museu:{i:"🏛️",n:"Museu",c:3}, comida:{i:"🍽️",n:"Comida",c:4}, compras:{i:"🛍️",n:"Compras",c:5},
+  noite:{i:"🍹",n:"Noite",c:6}, descanso:{i:"😴",n:"Descanso",c:7}, transporte:{i:"✈️",n:"Deslocamento",c:1},
+  hospedagem:{i:"🏨",n:"Hospedagem",c:3}
+};
+const MODOS={ "a pé":"🚶", "metrô":"🚇", "uber":"🚗", "ônibus":"🚌", "VLT":"🚈", "bonde":"🚋", "barco":"⛴️", "avião":"✈️" };
+const CATG=["Ingressos","Comida","Transporte","Compras","Hospedagem","Outros"];
+
+/* ---------------- roteiro pré-montado (tudo editável) ---------------- */
+function A(data,ini,dur,tipo,tit,custo,o){ return Object.assign({id:uid(),data,ini,dur,tipo,tit,custo:custo||0,
+  local:"",nota:"",dmodo:"a pé",dmin:0,dcusto:0,ing:false,res:false,feito:false,opc:false},o||{}); }
+
+/* encaixa as durações para que nada estoure o horário seguinte + deslocamento */
+function ajustaDuracoes(l){
+  const dias={};
+  l.forEach(a=>{ (dias[a.data]=dias[a.data]||[]).push(a); });
+  Object.keys(dias).forEach(d=>{
+    const s=dias[d].sort((x,y)=>toMin(x.ini)-toMin(y.ini));
+    for(let i=1;i<s.length;i++){
+      const limite=toMin(s[i].ini)-(Number(s[i].dmin)||0);
+      const fim=toMin(s[i-1].ini)+(Number(s[i-1].dur)||0);
+      if(fim>limite) s[i-1].dur=Math.max(15,limite-toMin(s[i-1].ini));
+    }
+  });
+  return l;
+}
+function roteiroPadrao(){ return ajustaDuracoes([
+/* ---- 15/09 terça — chegada + Copacabana ---- */
+A("2026-09-15","13:00",60,"hospedagem","Check-in",0,{local:"Rua Bulhões Carvalho, 238 — Copacabana",dmodo:"uber",dmin:30,dcusto:70,
+  nota:"Do Santos Dumont ~30 min. Quarto não pronto? Deixe as malas na recepção."}),
+A("2026-09-15","14:00",75,"comida","Almoço",45,{local:"Copacabana",dmodo:"a pé",dmin:5}),
+A("2026-09-15","15:30",30,"passeio","Caminhada pelo calçadão de Copacabana",0,{local:"Av. Atlântica",dmodo:"a pé",dmin:5,
+  nota:"O calçadão de Burle Marx tem 4 km. Do Posto 6 até o Posto 2 dá uns 40 min de caminhada tranquila."}),
+A("2026-09-15","16:00",70,"passeio","Forte de Copacabana",5,{local:"Praça Coronel Eugênio Franco, 1",dmodo:"a pé",dmin:10,
+  nota:"MEIA R$ 5 com carteirinha (inteira R$ 10). Ter a dom, 10h-18h. Adiantei 30 min do seu plano porque o sol se põe 17h50 e vale sair a tempo do Arpoador."}),
+A("2026-09-15","17:20",70,"praia","Pôr do sol na orla / Pedra do Arpoador",0,{local:"Arpoador",dmodo:"a pé",dmin:12,
+  nota:"Sol se põe às 17h50. Quando ele some, todo mundo aplaude — é tradição."}),
+A("2026-09-15","20:00",90,"comida","Jantar",60,{local:"Copacabana",dmodo:"a pé",dmin:10}),
+
+/* ---- 16/09 quarta — Jardim Botânico + Parque Lage + Cristo ---- */
+A("2026-09-16","08:00",45,"comida","Café da manhã",25,{dmodo:"a pé",dmin:5}),
+A("2026-09-16","09:00",150,"passeio","Jardim Botânico",20,{local:"Rua Jardim Botânico, 1008",dmodo:"uber",dmin:20,dcusto:30,
+  nota:"MEIA R$ 20 com carteirinha ou comprovante de matrícula (inteira R$ 40). Aberto 8h-17h. Não perca a alameda das palmeiras imperiais."}),
+A("2026-09-16","12:00",75,"comida","Almoço perto do Jardim Botânico",50,{dmodo:"a pé",dmin:10}),
+A("2026-09-16","13:30",105,"passeio","Parque Lage",0,{local:"Rua Jardim Botânico, 414",dmodo:"uber",dmin:8,dcusto:18,
+  nota:"Gratuito, 8h-17h. O palacete com a piscina e o Cristo ao fundo. Tem café no pátio para descansar antes de subir."}),
+A("2026-09-16","16:00",150,"passeio","Cristo Redentor — combo Paineiras (van)",135,{local:"Centro de Visitantes Paineiras",dmodo:"uber",dmin:25,dcusto:35,ing:true,
+  nota:"COMBO Paineiras: van + Cristo + AquaRio, R$ 135 por pessoa (o AquaRio fica para sábado). Obrigatória a Carteira Nacional de Identificação Estudantil (CNIE) para a tarifa de estudante. Confirme o último horário de subida da van ao comprar — costuma ser por volta das 17h."}),
+A("2026-09-16","18:40",50,"descanso","Retorno ao hotel",0,{dmodo:"uber",dmin:35,dcusto:50}),
+A("2026-09-16","20:00",90,"comida","Jantar",60,{dmodo:"a pé",dmin:8}),
+
+/* ---- 17/09 quinta — dia inteiro no Leblon ---- */
+A("2026-09-17","08:30",45,"comida","Café da manhã",25,{dmodo:"a pé",dmin:5}),
+A("2026-09-17","09:30",210,"praia","Praia do Leblon",0,{local:"Av. Delfim Moreira",dmodo:"uber",dmin:18,dcusto:28,
+  nota:"Cadeira + guarda-sol ~R$ 40 para o casal. Uns 20 quiosques na orla com banheiro e chuveiro. Mar mais limpo que Copacabana."}),
+A("2026-09-17","13:00",60,"comida","Almoço no quiosque",45,{dmodo:"a pé",dmin:3}),
+A("2026-09-17","14:00",180,"praia","Tarde na praia",0,{dmodo:"a pé",dmin:3}),
+A("2026-09-17","17:15",60,"trilha","Mirante do Leblon",0,{local:"Av. Niemeyer (divisa Leblon/Vidigal)",dmodo:"uber",dmin:10,dcusto:20,
+  nota:"Gratuito. Vista de Leblon, Ipanema e Dois Irmãos. Pôr do sol às 17h51 — chegue uns 20 min antes."}),
+A("2026-09-17","19:30",90,"comida","Jantar no Leblon",70,{dmodo:"uber",dmin:10,dcusto:20}),
+
+/* ---- 18/09 sexta — Centro histórico + SAARA ---- */
+A("2026-09-18","07:45",45,"comida","Café da manhã",25,{dmodo:"a pé",dmin:5}),
+A("2026-09-18","09:00",60,"passeio","Bonde de Santa Teresa",20,{local:"Estação Largo da Carioca",dmodo:"uber",dmin:35,dcusto:55,
+  nota:"Seg a sex 8h-17h40. R$ 20 ida e volta (não tem meia para universitário). Sente do lado esquerdo na subida."}),
+A("2026-09-18","10:00",60,"passeio","Parque das Ruínas",0,{local:"Santa Teresa",dmodo:"a pé",dmin:10,
+  nota:"Gratuito, com um dos melhores mirantes do Centro. Ao lado fica o Museu Chácara do Céu."}),
+A("2026-09-18","11:00",45,"passeio","Escadaria Selarón",0,{local:"Rua Manuel Carneiro — Lapa",dmodo:"uber",dmin:12,dcusto:18,
+  nota:"215 degraus de azulejos, gratuita. Segure bem o celular e evite ficar por ali depois do anoitecer."}),
+A("2026-09-18","11:45",60,"passeio","Real Gabinete Português de Leitura",0,{local:"Rua Luís de Camões, 30",dmodo:"uber",dmin:12,dcusto:18,
+  nota:"Gratuito, 10h-17h, só em dia útil — por isso está na sexta. Silêncio absoluto lá dentro."}),
+A("2026-09-18","13:00",60,"comida","Almoço no Centro",50,{dmodo:"a pé",dmin:8,
+  nota:"A Confeitaria Colombo (Gonçalves Dias, 32) fica a 5 min daqui — vale pelo salão de 1894."}),
+A("2026-09-18","14:00",210,"compras","SAARA",80,{local:"Rua da Alfândega e arredores",dmodo:"a pé",dmin:6,
+  nota:"Seg a sex 8h-19h · sáb 9h-14h · DOMINGO FECHA. Mais de 800 lojas. Leve dinheiro: à vista o desconto é maior. Mochila na frente do corpo."}),
+A("2026-09-18","17:45",120,"comida","Volta para Copacabana + jantar",60,{dmodo:"uber",dmin:35,dcusto:55}),
+
+/* ---- 19/09 sábado — museus + AquaRio + Pão de Açúcar ---- */
+A("2026-09-19","08:15",45,"comida","Café da manhã",25,{dmodo:"a pé",dmin:5}),
+A("2026-09-19","10:00",105,"museu","Museu do Amanhã",20,{local:"Praça Mauá, 1",dmodo:"uber",dmin:30,dcusto:50,ing:true,
+  nota:"MEIA R$ 20 (inteira R$ 40). ATENÇÃO: abre às 10h — por isso saí do seu horário de 9h. Ingresso tem horário marcado, compre no site."}),
+A("2026-09-19","11:50",70,"museu","MAR — Museu de Arte do Rio",10,{local:"Praça Mauá, 5",dmodo:"a pé",dmin:4,
+  nota:"MEIA R$ 10 (inteira R$ 20). Abre às 11h — também ajustei o horário. Fica coladinho no Museu do Amanhã."}),
+A("2026-09-19","13:05",60,"comida","Almoço na Praça Mauá",50,{dmodo:"a pé",dmin:8}),
+A("2026-09-19","14:15",135,"passeio","AquaRio",0,{local:"Praça Muhammad Ali — Gamboa",dmodo:"uber",dmin:10,dcusto:20,
+  nota:"JÁ INCLUÍDO no combo Paineiras de quarta (R$ 0 a mais). Maior aquário marinho da América do Sul, ~2h de visita."}),
+A("2026-09-19","16:45",165,"passeio","Bondinho do Pão de Açúcar",102,{local:"Av. Pasteur, 520 — Urca",dmodo:"uber",dmin:25,dcusto:45,ing:true,
+  nota:"MEIA R$ 102 com carteirinha. Aberto até 21h (último embarque 19h30). Chegando 16h45 você pega a cidade de dia, o pôr do sol (17h51) e a cidade acesa — exatamente como você queria."}),
+A("2026-09-19","19:45",90,"comida","Jantar na Urca / mureta",65,{local:"Urca",dmodo:"a pé",dmin:10,
+  nota:"A mureta da Urca é sentar no muro com vista pro Cristo. Leve pouco dinheiro."}),
+
+/* ---- 20/09 domingo — Rocinha + Ilha Fiscal ---- */
+A("2026-09-20","07:45",45,"comida","Café da manhã",25,{dmodo:"a pé",dmin:5}),
+A("2026-09-20","08:30",180,"passeio","Tour de mototáxi na Rocinha",220,{local:"Rocinha / São Conrado",dmodo:"uber",dmin:5,dcusto:0,opc:true,ing:true,
+  nota:"Passei para a MANHÃ porque a Ilha Fiscal só tem saídas 12h45, 14h15 e 15h30. Rio Moto Tour: R$ 220/pessoa com guia local e busca no hotel. Alternativa mais barata: Civitatis (~1h). Cheque notícias de segurança no dia."}),
+A("2026-09-20","12:15",60,"comida","Almoço no Centro",50,{local:"Praça XV",dmodo:"uber",dmin:35,dcusto:60}),
+A("2026-09-20","14:15",120,"passeio","Ilha Fiscal",30,{local:"Espaço Cultural da Marinha — Praça XV",dmodo:"a pé",dmin:10,ing:true,
+  nota:"MEIA R$ 30 (inteira R$ 60). Quinta a domingo, saídas 12h45 / 14h15 / 15h30. Compra SÓ antecipada (app Marinha Cultural / Ingresso com Desconto) e retirada na bilheteria, que funciona 11h-15h10. A Marinha listou fechamentos em 16 e 17/09 — confirme a data no site antes."}),
+A("2026-09-20","16:30",60,"passeio","Praça XV, Paço Imperial e Arco do Teles",0,{dmodo:"a pé",dmin:5,opc:true,
+  nota:"Opcional: fica na saída da Ilha Fiscal, tudo gratuito."}),
+A("2026-09-20","17:45",45,"descanso","Retorno ao hotel",0,{dmodo:"uber",dmin:35,dcusto:55}),
+A("2026-09-20","19:30",90,"comida","Jantar",60,{dmodo:"a pé",dmin:8}),
+
+/* ---- 21/09 segunda — dia de praia ---- */
+A("2026-09-21","05:30",150,"passeio","SUP no nascer do sol em Copacabana",150,{local:"Posto 6 — Copacabana",dmodo:"a pé",dmin:5,ing:true,
+  nota:"Sol nasce 05h57. EcoClube SUP e Gladiadores SUP cobram a partir de R$ 150/pessoa, ~2h, com prancha, remo, colete e instrutor. Precisa agendar antes (site ou WhatsApp) e depende do mar."}),
+A("2026-09-21","08:00",60,"comida","Café da manhã",30,{dmodo:"a pé",dmin:5}),
+A("2026-09-21","09:15",75,"descanso","Banho e descanso no hotel",0,{dmodo:"a pé",dmin:5}),
+A("2026-09-21","10:30",240,"praia","Praia do Arpoador",0,{local:"Arpoador",dmodo:"a pé",dmin:12,
+  nota:"Melhor pedaço para ficar o dia: mar mais calmo no cantinho e pouca caminhada até o hotel."}),
+A("2026-09-21","14:30",75,"comida","Almoço no quiosque",45,{dmodo:"a pé",dmin:3}),
+A("2026-09-21","15:45",100,"praia","Caminhada até Ipanema",0,{dmodo:"a pé",dmin:5,
+  nota:"Do Arpoador até o Posto 9 são uns 15 min pela areia."}),
+A("2026-09-21","17:30",60,"praia","Pôr do sol na Pedra do Arpoador",0,{dmodo:"a pé",dmin:10,
+  nota:"Despedida do Rio no melhor lugar possível. Sol se põe 17h52."}),
+A("2026-09-21","20:00",120,"comida","Jantar de despedida",90,{dmodo:"a pé",dmin:10}),
+
+/* ---- 22/09 terça — volta ---- */
+A("2026-09-22","07:30",60,"comida","Café da manhã",30,{dmodo:"a pé",dmin:5}),
+A("2026-09-22","08:30",45,"hospedagem","Check-out",0,{dmodo:"a pé",dmin:5}),
+A("2026-09-22","09:20",35,"compras","Última volta / lembrancinhas",40,{dmodo:"a pé",dmin:5,opc:true}),
+A("2026-09-22","10:00",60,"transporte","Retorno — Uber para o aeroporto",0,{dmodo:"uber",dmin:0,dcusto:70,
+  nota:"Ajuste o horário conforme o seu voo. Saia com pelo menos 2h30 de folga."})
+]);}
+
+/* ---------------- catálogo de lugares ---------------- */
+function lugaresPadrao(){ return [
+ {id:uid(),nome:"Cristo Redentor (Trem do Corcovado)",tipo:"passeio",bairro:"Cosme Velho",horario:"Todo dia, ~8h-18h",preco:"trem R$ 107 meia · van das Paineiras R$ 60 meia",tempo:"2h",
+  dica:"Compre online com horário marcado. Alternativa mais barata: van oficial das Paineiras (~R$ 87).",mapa:"Trem do Corcovado Cosme Velho"},
+ {id:uid(),nome:"Bondinho Pão de Açúcar",tipo:"passeio",bairro:"Urca",horario:"Todo dia, 8h30-21h",preco:"R$ 102 meia (inteira R$ 205)",tempo:"2h",
+  dica:"Melhor no fim da tarde para pegar o pôr do sol lá em cima.",mapa:"Bondinho Pão de Açúcar"},
+ {id:uid(),nome:"Forte de Copacabana",tipo:"passeio",bairro:"Copacabana",horario:"Ter a dom, 10h-18h",preco:"R$ 5 meia (inteira R$ 10)",tempo:"1h30",
+  dica:"A 10 min a pé da sua hospedagem. Café com vista para toda a praia.",mapa:"Forte de Copacabana"},
+ {id:uid(),nome:"Museu do Amanhã",tipo:"museu",bairro:"Praça Mauá",horario:"Ter a dom (fecha seg)",preco:"R$ 20 meia (inteira R$ 40)",tempo:"2h",
+  dica:"No dia 10 de cada mês custa R$ 10. Confirme o horário no site antes de ir.",mapa:"Museu do Amanhã"},
+ {id:uid(),nome:"MAR — Museu de Arte do Rio",tipo:"museu",bairro:"Praça Mauá",horario:"Ter a dom, 11h-18h",preco:"R$ 10 meia · terça grátis",tempo:"1h30",
+  dica:"Fica coladinho no Museu do Amanhã — dá para fazer os dois no mesmo dia.",mapa:"Museu de Arte do Rio MAR"},
+ {id:uid(),nome:"Maracanã — tour do estádio",tipo:"passeio",bairro:"Maracanã",horario:"9h-17h (última entrada 16h30)",preco:"a partir de R$ 94",tempo:"1h",
+  dica:"Pode ser suspenso em dia de jogo. Chega fácil de metrô (linha 2).",mapa:"Estádio do Maracanã"},
+ {id:uid(),nome:"AquaRio",tipo:"passeio",bairro:"Gamboa",horario:"Todo dia, 9h-17h/18h",preco:"meia ~R$ 40 · incluída no combo Paineiras",tempo:"2h30",
+  dica:"Maior aquário marinho da América do Sul. Compre online, sai mais barato.",mapa:"AquaRio"},
+ {id:uid(),nome:"Jardim Botânico",tipo:"passeio",bairro:"Jardim Botânico",horario:"8h-17h (quarta abre 11h)",preco:"R$ 20 meia (inteira R$ 40)",tempo:"2h",
+  dica:"Combine com o Parque Lage, que fica a 10 min a pé e é gratuito.",mapa:"Jardim Botânico do Rio de Janeiro"},
+ {id:uid(),nome:"Parque Lage",tipo:"passeio",bairro:"Jardim Botânico",horario:"Todo dia, 8h-17h",preco:"Grátis",tempo:"1h",
+  dica:"O palacete com a piscina e o Cristo ao fundo. Tem café no pátio.",mapa:"Parque Lage"},
+ {id:uid(),nome:"Escadaria Selarón",tipo:"passeio",bairro:"Lapa",horario:"24h (rua pública)",preco:"Grátis",tempo:"30 min",
+  dica:"Vá de manhã em dia de semana para fotos sem multidão. Cuidado com o celular.",mapa:"Escadaria Selarón"},
+ {id:uid(),nome:"Bonde de Santa Teresa",tipo:"passeio",bairro:"Santa Teresa",horario:"Seg-sex 8h-17h40 · sáb 10h-17h40 · dom 11h-16h40",preco:"R$ 20 (ida e volta)",tempo:"1h",
+  dica:"Sai do Largo da Carioca. Dá direito a reembarque no mesmo bilhete.",mapa:"Bonde de Santa Teresa Largo da Carioca"},
+ {id:uid(),nome:"Real Gabinete Português de Leitura",tipo:"museu",bairro:"Centro",horario:"Dias úteis, 10h-17h",preco:"Grátis",tempo:"40 min",
+  dica:"Fecha nos fins de semana. Silêncio absoluto lá dentro — e vale cada minuto.",mapa:"Real Gabinete Português de Leitura"},
+ {id:uid(),nome:"Roda-gigante Yup Star",tipo:"passeio",bairro:"Porto Maravilha",horario:"Todo dia, 10h-18h",preco:"a partir de R$ 49",tempo:"30 min",
+  dica:"88 m de altura, com vista da Baía. Melhor no fim da tarde.",mapa:"Yup Star Rio"},
+ {id:uid(),nome:"Museu Nacional / Quinta da Boa Vista",tipo:"museu",bairro:"São Cristóvão",horario:"Parque 8h-18h",preco:"Parque grátis",tempo:"2h",
+  dica:"O museu reabriu só parcialmente após o incêndio — confira o que está aberto antes de ir.",mapa:"Quinta da Boa Vista"},
+ {id:uid(),nome:"Passeio de barco na Baía de Guanabara",tipo:"passeio",bairro:"Marina da Glória",horario:"Saídas de manhã e à tarde",preco:"R$ 80 a R$ 200",tempo:"2h a 4h",
+  dica:"Preço varia muito por operador. Alguns param para banho na Ilha Fiscal/Paquetá.",mapa:"Marina da Glória"},
+ {id:uid(),nome:"Praia de Copacabana (posto 6)",tipo:"praia",bairro:"Copacabana",horario:"Sempre",preco:"Grátis",tempo:"2h a 3h",
+  dica:"Sua praia de casa: a 5 min a pé. Cadeira + guarda-sol ~R$ 30 o dia.",mapa:"Posto 6 Copacabana"},
+ {id:uid(),nome:"Praia de Ipanema (postos 8 e 9)",tipo:"praia",bairro:"Ipanema",horario:"Sempre",preco:"Grátis",tempo:"2h a 3h",
+  dica:"Mar mais bonito e água mais limpa que Copacabana. 20 min a pé pelo Arpoador.",mapa:"Posto 9 Ipanema"},
+ {id:uid(),nome:"Praia Vermelha",tipo:"praia",bairro:"Urca",horario:"Sempre",preco:"Grátis",tempo:"1h30",
+  dica:"Pequena e protegida — boa quando o mar está agitado nas outras praias.",mapa:"Praia Vermelha Urca"},
+ {id:uid(),nome:"Prainha e Grumari",tipo:"praia",bairro:"Zona Oeste",horario:"Sempre",preco:"Grátis",tempo:"meio dia",
+  dica:"As mais bonitas do Rio, mas 45-60 min de Uber (R$ 60-100 por trecho). Só vale com o dia todo livre.",mapa:"Prainha Rio de Janeiro"},
+ {id:uid(),nome:"Trilha da Pedra Bonita",tipo:"trilha",bairro:"São Conrado",horario:"Parque 8h-17h",preco:"Grátis",tempo:"2h",
+  dica:"Fácil/moderada, 35 min de subida. Não precisa de guia.",mapa:"Trilha Pedra Bonita"},
+ {id:uid(),nome:"Trilha do Morro Dois Irmãos",tipo:"trilha",bairro:"Vidigal",horario:"Manhã",preco:"R$ 120-150 com guia (+ mototáxi R$ 7)",tempo:"3h a 4h",
+  dica:"Vista mais bonita da Zona Sul. Vá com guia — o acesso é pelo Vidigal.",mapa:"Morro Dois Irmãos Vidigal"},
+ {id:uid(),nome:"Trilha da Pedra do Telégrafo",tipo:"trilha",bairro:"Barra de Guaratiba",horario:"Manhã",preco:"Grátis (foto ~R$ 10)",tempo:"meio dia",
+  dica:"A foto 'pendurado no penhasco'. Mais de 1h de Uber (R$ 90-130). Fim de semana tem fila de 1-2h.",mapa:"Pedra do Telégrafo"},
+ {id:uid(),nome:"Pista Cláudio Coutinho + Morro da Urca",tipo:"trilha",bairro:"Urca",horario:"6h-18h",preco:"Grátis",tempo:"1h30",
+  dica:"Caminho plano à beira-mar com micos. Dá para subir a pé ao Morro da Urca e pegar o bondinho só de lá pra cima.",mapa:"Pista Cláudio Coutinho"},
+ {id:uid(),nome:"Mirante Dona Marta",tipo:"trilha",bairro:"Cosme Velho",horario:"8h-17h",preco:"Grátis",tempo:"1h",
+  dica:"A vista de cartão-postal do Rio inteiro. Combine ida e volta com o mesmo motorista.",mapa:"Mirante Dona Marta"},
+ {id:uid(),nome:"Lagoa Rodrigo de Freitas",tipo:"passeio",bairro:"Lagoa",horario:"Sempre",preco:"Pedalinho R$ 30-50",tempo:"1h30",
+  dica:"Fim de tarde é o melhor horário. Volta completa de bike: 7,5 km.",mapa:"Lagoa Rodrigo de Freitas"},
+ {id:uid(),nome:"Feira Hippie de Ipanema",tipo:"compras",bairro:"Ipanema",horario:"Domingo, 7h-19h",preco:"Grátis",tempo:"1h30",
+  dica:"Na Praça General Osório, ao lado do metrô. Melhor lugar para lembrancinhas.",mapa:"Feira Hippie de Ipanema"},
+ {id:uid(),nome:"Feira de São Cristóvão",tipo:"noite",bairro:"São Cristóvão",horario:"Ter-qui 10h-18h · sex-sáb até 4h · dom 10h-20h",preco:"R$ 10 (sex a dom)",tempo:"3h",
+  dica:"Forró, carne de sol e caipirinha. Vá e volte de Uber.",mapa:"Feira de São Cristóvão"},
+ {id:uid(),nome:"Ilha Fiscal",tipo:"passeio",bairro:"Praça XV / Centro",horario:"Qui a dom · saídas 12h45, 14h15 e 15h30",preco:"R$ 30 meia (inteira R$ 60)",tempo:"2h",
+  dica:"Compra só antecipada pelo app Marinha Cultural. Retirada na bilheteria (11h-15h10). Confirme fechamentos por evento.",mapa:"Espaço Cultural da Marinha Praça XV"},
+ {id:uid(),nome:"SAARA",tipo:"compras",bairro:"Centro",horario:"Seg-sex 8h-19h · sáb 9h-14h · dom fechado",preco:"Grátis",tempo:"3h",
+  dica:"800+ lojas populares. Leve dinheiro para conseguir desconto e mochila na frente do corpo.",mapa:"SAARA Rua da Alfândega"},
+ {id:uid(),nome:"Tour de mototáxi na Rocinha",tipo:"passeio",bairro:"Rocinha / São Conrado",horario:"Saídas a partir das 8h",preco:"R$ 220 (Rio Moto Tour) · ~US$ 52 (Civitatis)",tempo:"1h a 3h",
+  dica:"Vá com operador estabelecido e guia local credenciado. Confira notícias de segurança no dia.",mapa:"Rocinha mirante"},
+ {id:uid(),nome:"SUP no nascer do sol (Copacabana)",tipo:"passeio",bairro:"Posto 6 — Copacabana",horario:"Antes do amanhecer (~5h30)",preco:"a partir de R$ 150",tempo:"2h",
+  dica:"EcoClube SUP ou Gladiadores SUP. Agende antes; sai da praia em frente à sua hospedagem.",mapa:"Posto 6 Copacabana"},
+ {id:uid(),nome:"Mirante do Leblon",tipo:"trilha",bairro:"Av. Niemeyer",horario:"~6h às 22h",preco:"Grátis",tempo:"40 min",
+  dica:"No alto da Av. Niemeyer, na divisa com o Vidigal. Melhor no pôr do sol.",mapa:"Mirante do Leblon Avenida Niemeyer"},
+ {id:uid(),nome:"Praia do Leblon",tipo:"praia",bairro:"Leblon",horario:"Sempre",preco:"Grátis (cadeira+guarda-sol ~R$ 40)",tempo:"dia inteiro",
+  dica:"Quiosques com banheiro e chuveiro na Av. Delfim Moreira. ~20 min de Uber de Copacabana.",mapa:"Praia do Leblon"},
+ {id:uid(),nome:"Parque das Ruínas",tipo:"passeio",bairro:"Santa Teresa",horario:"Ter a dom",preco:"Grátis",tempo:"1h",
+  dica:"Mirante lindo do Centro, ao lado do Museu Chácara do Céu.",mapa:"Parque das Ruínas Santa Teresa"},
+ {id:uid(),nome:"Cristo Redentor — van Paineiras",tipo:"passeio",bairro:"Cosme Velho / Paineiras",horario:"Todo dia, ~8h-17h",preco:"Van Copacabana R$ 105 meia · das Paineiras R$ 60 meia · combo com AquaRio R$ 135",tempo:"2h30",
+  dica:"Exige a Carteira Nacional de Identificação Estudantil (CNIE) para a tarifa de estudante.",mapa:"Centro de Visitantes Paineiras Corcovado"}
+];}
+
+function checklistPadrao(){ return [
+ {id:uid(),g:"Documentos",t:"RG/CNH e cartão de embarque",ok:false},
+ {id:uid(),g:"Documentos",t:"Carteirinha de estudante (CIE/CNIE) dos dois — sem ela não sai meia",ok:false},
+ {id:uid(),g:"Documentos",t:"Cartão de crédito + um pouco de dinheiro trocado",ok:false},
+ {id:uid(),g:"Documentos",t:"Comprovante da hospedagem e ingressos no celular",ok:false},
+ {id:uid(),g:"Praia",t:"Protetor solar (compre no Rio, sai mais barato)",ok:false},
+ {id:uid(),g:"Praia",t:"Canga, chinelo, óculos de sol e boné",ok:false},
+ {id:uid(),g:"Praia",t:"Bolsa pequena à prova d'água para celular",ok:false},
+ {id:uid(),g:"Trilha",t:"Tênis com boa aderência",ok:false},
+ {id:uid(),g:"Trilha",t:"Garrafa de água de 1,5 L e barrinha de cereal",ok:false},
+ {id:uid(),g:"Roupas",t:"1 look mais arrumado (jantar/Lapa)",ok:false},
+ {id:uid(),g:"Roupas",t:"Blusa leve — setembro esfria à noite (~18 °C)",ok:false},
+ {id:uid(),g:"Roupas",t:"Capa de chuva ou guarda-chuva pequeno",ok:false},
+ {id:uid(),g:"Saúde",t:"Remédios de uso contínuo + analgésico",ok:false},
+ {id:uid(),g:"Saúde",t:"Repelente",ok:false},
+ {id:uid(),g:"Eletrônicos",t:"Carregador, cabo e power bank",ok:false},
+ {id:uid(),g:"Antes de sair",t:"Baixar mapa do Rio offline no Google Maps",ok:false},
+ {id:uid(),g:"Antes de sair",t:"Instalar Uber/99 e conferir se o cartão está válido",ok:false},
+ {id:uid(),g:"Antes de sair",t:"Comprar combo Paineiras (Cristo + AquaRio)",ok:false},
+ {id:uid(),g:"Antes de sair",t:"Comprar ingresso do Bondinho e da Ilha Fiscal",ok:false},
+ {id:uid(),g:"Antes de sair",t:"Reservar SUP do nascer do sol e tour da Rocinha",ok:false}
+];}
+
+function seed(){ return {
+  viagem:{ titulo:"Rio de Janeiro", inicio:"2026-09-15", fim:"2026-09-22", pessoas:2,
+    hospedagem:"Rua Bulhões Carvalho, 238 — Copacabana (Posto 6)",
+    orcamentoPessoa:2000, tema:"auto" },
+  ativs: roteiroPadrao(), lugares: lugaresPadrao(), gastos:[], check: checklistPadrao(), notas:""
+}; }
+
+let db=load();
+function load(){ try{ const raw=store.get(KEY); if(!raw) return seed();
+    const d=JSON.parse(raw), s=seed();
+    return Object.assign(s,d,{viagem:Object.assign(s.viagem,d.viagem||{})});
+  }catch(e){ return seed(); } }
+let saveT=null;
+function save(){ clearTimeout(saveT); saveT=setTimeout(()=>store.set(KEY,JSON.stringify(db)),120); }
+function uid(){ return Math.random().toString(36).slice(2,9)+Date.now().toString(36).slice(-3); }
+/* ---------------- utilidades ---------------- */
+const DIAS=["domingo","segunda","terça","quarta","quinta","sexta","sábado"];
+const DIAS3=["dom","seg","ter","qua","qui","sex","sáb"];
+const MESES=["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
+const nf=new Intl.NumberFormat("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2});
+const nf0=new Intl.NumberFormat("pt-BR",{maximumFractionDigits:0});
+function money(v){ const n=Number(v)||0; return (n<0?"-R$ ":"R$ ")+nf.format(Math.abs(n)); }
+function money0(v){ return "R$ "+nf0.format(Math.round(Number(v)||0)); }
+function short(v){ const n=Math.abs(Number(v)||0);
+  if(n>=1000) return "R$ "+(n/1000).toFixed(n>=10000?0:1).replace(".",",")+"k";
+  return "R$ "+nf0.format(n); }
+function r2(v){ return Math.round((Number(v)||0)*100)/100; }
+function parseNum(s){ if(typeof s==="number") return s;
+  s=String(s==null?"":s).replace(/\s|R\$/g,"").trim(); if(!s) return 0;
+  if(s.indexOf(",")>-1) s=s.replace(/\./g,"").replace(",","."); const n=parseFloat(s); return isNaN(n)?0:n; }
+function esc(s){ return String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+function dObj(iso){ const [y,m,d]=iso.split("-").map(Number); return new Date(y,m-1,d); }
+function dow(iso){ return dObj(iso).getDay(); }
+function dLabel(iso){ const d=dObj(iso); return DIAS[d.getDay()]+", "+d.getDate()+" de "+MESES[d.getMonth()]; }
+function dCurto(iso){ const d=dObj(iso); return DIAS3[d.getDay()]+" "+String(d.getDate()).padStart(2,"0")+"/"+String(d.getMonth()+1).padStart(2,"0"); }
+function dNum(iso){ return String(dObj(iso).getDate()).padStart(2,"0"); }
+function addDays(iso,n){ const d=dObj(iso); d.setDate(d.getDate()+n);
+  return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); }
+function diffDays(a,b){ return Math.round((dObj(b)-dObj(a))/86400000); }
+function hoje(){ const d=new Date(); return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); }
+function toMin(h){ const p=String(h||"0:00").split(":"); return (+p[0]||0)*60+(+p[1]||0); }
+function toHora(m){ m=((Math.round(m)%1440)+1440)%1440; return String(Math.floor(m/60)).padStart(2,"0")+":"+String(m%60).padStart(2,"0"); }
+function dur(m){ m=Math.max(0,Math.round(m)); const h=Math.floor(m/60), r=m%60;
+  return h? (h+"h"+(r?String(r).padStart(2,"0"):"")) : (r+" min"); }
+function mapa(q){ return "https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(q+" Rio de Janeiro"); }
+function toast(msg){ const t=document.getElementById("toast"); t.textContent=msg; t.classList.add("on");
+  clearTimeout(t._t); t._t=setTimeout(()=>t.classList.remove("on"),1900); }
+const SERIES=["--s1","--s2","--s3","--s4","--s5","--s6","--s7","--s8"];
+function sColor(i){ return "var("+SERIES[i%8]+")"; }
+
+/* nascer/pôr do sol no Rio (aproximado, sem horário de verão) */
+const SOL={"09-15":["06:03","17:50"],"09-16":["06:02","17:50"],"09-17":["06:01","17:51"],"09-18":["06:00","17:51"],
+           "09-19":["05:59","17:51"],"09-20":["05:58","17:52"],"09-21":["05:57","17:52"],"09-22":["05:56","17:52"]};
+function sol(iso){ return SOL[iso.slice(5)] || null; }
+
+/* ---------------- motor ---------------- */
+function dias(){ const out=[]; const n=Math.max(0,diffDays(db.viagem.inicio,db.viagem.fim));
+  for(let i=0;i<=n;i++) out.push(addDays(db.viagem.inicio,i)); return out; }
+function pessoas(){ return Math.max(1,Number(db.viagem.pessoas)||1); }
+function ativsDia(d){ return db.ativs.filter(a=>a.data===d).sort((a,b)=>toMin(a.ini)-toMin(b.ini)); }
+function fimDe(a){ return toMin(a.ini)+(Number(a.dur)||0); }
+/* custo total da atividade para o grupo: ingresso/refeição por pessoa + deslocamento (valor cheio) */
+function custoAtiv(a){ return r2((Number(a.custo)||0)*pessoas()+(Number(a.dcusto)||0)); }
+function custoDia(d){ return r2(ativsDia(d).filter(a=>!a.opc||a.incluir!==false).reduce((s,a)=>s+custoAtiv(a),0)); }
+function custoDiaSemOpc(d){ return r2(ativsDia(d).filter(a=>!a.opc).reduce((s,a)=>s+custoAtiv(a),0)); }
+function custoTotal(){ return r2(dias().reduce((s,d)=>s+custoDia(d),0)); }
+function custoTotalSemOpc(){ return r2(dias().reduce((s,d)=>s+custoDiaSemOpc(d),0)); }
+function catDe(a){
+  if(a.tipo==="comida"||a.tipo==="noite") return "Comida";
+  if(a.tipo==="compras") return "Compras";
+  if(a.tipo==="hospedagem") return "Hospedagem";
+  if(a.tipo==="transporte") return "Transporte";
+  return (Number(a.custo)||0)>0 ? "Ingressos" : "Outros";
+}
+function custoPorCategoria(){
+  const m={};
+  db.ativs.forEach(a=>{
+    const c=(Number(a.custo)||0)*pessoas();
+    if(c>0){ const k=catDe(a); m[k]=r2((m[k]||0)+c); }
+    const t=Number(a.dcusto)||0;
+    if(t>0) m["Transporte"]=r2((m["Transporte"]||0)+t);
+  });
+  return Object.entries(m).map(([n,v])=>({n,v})).sort((a,b)=>b.v-a.v);
+}
+function horasPorTipo(d){
+  const m={};
+  ativsDia(d).forEach(a=>{ const k=TIPOS[a.tipo]?TIPOS[a.tipo].n:"Outros"; m[k]=(m[k]||0)+(Number(a.dur)||0); });
+  return Object.entries(m).map(([n,v])=>({n,v})).sort((a,b)=>b.v-a.v);
+}
+function deslocDia(d){ const l=ativsDia(d); return { min:l.reduce((s,a)=>s+(Number(a.dmin)||0),0),
+  custo:r2(l.reduce((s,a)=>s+(Number(a.dcusto)||0),0)) }; }
+/* conflito: atividade começa antes do fim da anterior + deslocamento */
+function conflitos(d){
+  const l=ativsDia(d), out={};
+  for(let i=1;i<l.length;i++){
+    const need=fimDe(l[i-1])+(Number(l[i].dmin)||0);
+    if(toMin(l[i].ini)<need-1) out[l[i].id]=need-toMin(l[i].ini);
+  }
+  return out;
+}
+function ingressosPendentes(){ return db.ativs.filter(a=>a.ing&&!a.res); }
+function progresso(){ const t=db.ativs.length, f=db.ativs.filter(a=>a.feito).length; return {t,f,pct:t?f/t*100:0}; }
+/* gastos reais */
+function gastosDia(d){ return db.gastos.filter(g=>g.data===d).sort((a,b)=>(b.id).localeCompare(a.id)); }
+function realDia(d){ return r2(gastosDia(d).reduce((s,g)=>s+(Number(g.valor)||0),0)); }
+function realTotal(){ return r2(db.gastos.reduce((s,g)=>s+(Number(g.valor)||0),0)); }
+function realPorCategoria(){ const m={};
+  db.gastos.forEach(g=>{ const k=g.cat||"Outros"; m[k]=r2((m[k]||0)+(Number(g.valor)||0)); });
+  return Object.entries(m).map(([n,v])=>({n,v})).sort((a,b)=>b.v-a.v); }
+function serieDias(){ return dias().map(d=>({d, plan:custoDia(d), real:realDia(d)})); }
+function diaAtualIdx(){ const h=hoje(), ds=dias(); const i=ds.indexOf(h); return i>=0?i:0; }
+/* ---------------- gráficos (SVG puro, offline) ---------------- */
+const W=360;
+function svgOpen(h){ return '<svg class="chart" viewBox="0 0 '+W+' '+h+'" preserveAspectRatio="xMidYMid meet" role="img">'; }
+function tipAttr(t){ return ' data-tip="'+esc(t)+'"'; }
+function barPath(x,y,w,h,r){
+  r=Math.min(r,w/2,Math.max(0,h)); if(h<=0.4) h=0.4;
+  return 'M'+x+' '+(y+h)+'V'+(y+r)+'q0 '+(-r)+' '+r+' '+(-r)+'h'+(w-2*r)+'q'+r+' 0 '+r+' '+r+'V'+(y+h)+'Z';
+}
+function barPathH(x,y,w,h,r){
+  r=Math.min(r,h/2,Math.max(0,w)); if(w<=0.4) w=0.4;
+  return 'M'+x+' '+y+'h'+(w-r)+'q'+r+' 0 '+r+' '+r+'v'+(h-2*r)+'q0 '+r+' '+(-r)+' '+r+'H'+x+'Z';
+}
+function niceMax(v){ if(v<10) return 10; const p=Math.pow(10,Math.floor(Math.log10(v))); const n=v/p;
+  const s=n<=1?1:n<=1.2?1.2:n<=1.5?1.5:n<=2?2:n<=2.5?2.5:n<=3?3:n<=4?4:n<=5?5:n<=6?6:n<=8?8:10; return s*p; }
+
+/* rosca por categoria */
+function donut(data, totalLbl){
+  const h=210, cx=W/2, cy=100, R=78, TH=22, r=R-TH/2;
+  const tot=data.reduce((s,d)=>s+d.v,0);
+  if(!tot) return '<div class="empty">Nada para mostrar ainda.</div>';
+  const gapDeg = Math.min(6, 2/(2*Math.PI*r)*360);
+  let a=-90, out=svgOpen(h);
+  const top = data.slice(0,7);
+  const rest = data.slice(7);
+  const arr = rest.length? top.concat([{n:"Outros ("+rest.length+")",v:r2(rest.reduce((s,d)=>s+d.v,0))}]) : top;
+  arr.forEach((d,i)=>{
+    const sweep=d.v/tot*360;
+    const a0=a+(sweep>gapDeg?gapDeg/2:0), a1=a+sweep-(sweep>gapDeg?gapDeg/2:0);
+    const p0=[cx+r*Math.cos(a0*Math.PI/180), cy+r*Math.sin(a0*Math.PI/180)];
+    const p1=[cx+r*Math.cos(a1*Math.PI/180), cy+r*Math.sin(a1*Math.PI/180)];
+    const large=(a1-a0)>180?1:0;
+    out+='<path d="M'+p0[0].toFixed(1)+' '+p0[1].toFixed(1)+'A'+r+' '+r+' 0 '+large+' 1 '+p1[0].toFixed(1)+' '+p1[1].toFixed(1)+
+      '" fill="none" stroke="'+sColor(i)+'" stroke-width="'+TH+'" stroke-linecap="butt"'+
+      tipAttr(d.n+" · "+money(d.v)+" · "+(d.v/tot*100).toFixed(0)+"%")+'></path>';
+    a+=sweep;
+  });
+  out+='<text x="'+cx+'" y="'+(cy-4)+'" text-anchor="middle" font-size="11" fill="var(--muted)">'+esc(totalLbl||"Total")+'</text>';
+  const totTxt=money(tot), fs = totTxt.length>11?14 : totTxt.length>9?16 : 19;
+  out+='<text x="'+cx+'" y="'+(cy+16)+'" text-anchor="middle" font-size="'+fs+'" font-weight="650" fill="var(--ink)">'+totTxt+'</text>';
+  out+='</svg>';
+  let leg='<div class="legend">';
+  arr.forEach((d,i)=>{ leg+='<div><i class="dot" style="background:'+sColor(i)+'"></i>'+esc(d.n)+' · <b style="font-weight:600">'+(d.v/tot*100).toFixed(0)+'%</b></div>'; });
+  leg+='</div>';
+  let tv='<details class="tv"><summary>ver como tabela</summary><table class="tbl"><tr><th>Categoria</th><th class="n">Valor</th><th class="n">%</th></tr>';
+  data.forEach(d=>tv+='<tr><td>'+esc(d.n)+'</td><td class="n">'+money(d.v)+'</td><td class="n">'+(d.v/tot*100).toFixed(0)+'%</td></tr>');
+  tv+='</table></details>';
+  return out+leg+tv;
+}
+
+/* barras agrupadas: receita x despesa por mês */
+function barsGrouped(rows, sers){
+  const h=200, padL=42, padR=8, padT=14, padB=26;
+  const iw=W-padL-padR, ih=h-padT-padB;
+  const max=niceMax(Math.max(1,...rows.flatMap(r=>sers.map(s=>r[s.k]))));
+  const band=iw/rows.length, gw=Math.min(24*sers.length+4, band*0.72);
+  const bw=Math.min(20,(gw-2*(sers.length-1))/sers.length);
+  let out=svgOpen(h);
+  for(let i=0;i<=4;i++){ const y=padT+ih-ih*i/4;
+    out+='<line x1="'+padL+'" x2="'+(W-padR)+'" y1="'+y+'" y2="'+y+'" stroke="var(--grid)" stroke-width="1"></line>';
+    out+='<text x="'+(padL-6)+'" y="'+(y+3.5)+'" text-anchor="end" font-size="9.5" fill="var(--muted)">'+short(max*i/4)+'</text>'; }
+  rows.forEach((r,ri)=>{
+    const x0=padL+band*ri+(band-gw)/2+(gw-(bw*sers.length+2*(sers.length-1)))/2;
+    sers.forEach((s,si)=>{
+      const v=Math.max(0,r[s.k]), bh=v/max*ih, x=x0+si*(bw+2), y=padT+ih-bh;
+      out+='<path d="'+barPath(x,y,bw,bh,4)+'" fill="'+s.c+'"'+tipAttr(esc(r.tip||r.lbl)+" · "+s.n+": "+money(r[s.k]))+'></path>';
+    });
+    if(rows.length<=8 || ri%2===0)
+      out+='<text x="'+(padL+band*ri+band/2)+'" y="'+(h-8)+'" text-anchor="middle" font-size="9.5" fill="var(--muted)">'+esc(r.lbl)+'</text>';
+  });
+  out+='<line x1="'+padL+'" x2="'+(W-padR)+'" y1="'+(padT+ih)+'" y2="'+(padT+ih)+'" stroke="var(--axis)" stroke-width="1"></line></svg>';
+  let leg='<div class="legend">';
+  sers.forEach(s=>leg+='<div><i class="dot" style="background:'+s.c+'"></i>'+esc(s.n)+'</div>');
+  leg+='</div>';
+  let tv='<details class="tv"><summary>ver como tabela</summary><table class="tbl"><tr><th>Dia</th>'+sers.map(s=>'<th class="n">'+esc(s.n)+'</th>').join("")+'</tr>';
+  rows.forEach(r=>tv+='<tr><td>'+esc(r.lbl)+'</td>'+sers.map(s=>'<td class="n">'+money(r[s.k])+'</td>').join("")+'</tr>');
+  tv+='</table></details>';
+  return out+leg+tv;
+}
+
+/* linha: evolução do saldo */
+function lineChart(rows, key, cor, nome){
+  const h=170, padL=42, padR=14, padT=14, padB=24;
+  const iw=W-padL-padR, ih=h-padT-padB;
+  const vals=rows.map(r=>r[key]);
+  const rawMax=Math.max(...vals,0), rawMin=Math.min(...vals,0);
+  const max=niceMax(Math.max(1,rawMax)), min=rawMin<0?-niceMax(-rawMin):0;
+  const y=v=>padT+ih-((v-min)/(max-min))*ih;
+  const x=i=>padL+(rows.length===1?iw/2:iw*i/(rows.length-1));
+  let out=svgOpen(h);
+  for(let i=0;i<=3;i++){ const v=min+(max-min)*i/3, yy=y(v);
+    out+='<line x1="'+padL+'" x2="'+(W-padR)+'" y1="'+yy+'" y2="'+yy+'" stroke="var(--grid)"></line>';
+    out+='<text x="'+(padL-6)+'" y="'+(yy+3.5)+'" text-anchor="end" font-size="9.5" fill="var(--muted)">'+short(v)+'</text>'; }
+  if(min<0) out+='<line x1="'+padL+'" x2="'+(W-padR)+'" y1="'+y(0)+'" y2="'+y(0)+'" stroke="var(--axis)"></line>';
+  const pts=rows.map((r,i)=>[x(i),y(r[key])]);
+  out+='<path d="M'+pts.map(p=>p[0].toFixed(1)+' '+p[1].toFixed(1)).join("L")+'L'+pts[pts.length-1][0]+' '+y(min)+'L'+pts[0][0]+' '+y(min)+'Z" fill="'+cor+'" opacity=".10"></path>';
+  out+='<path d="M'+pts.map(p=>p[0].toFixed(1)+' '+p[1].toFixed(1)).join("L")+'" fill="none" stroke="'+cor+'" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"></path>';
+  rows.forEach((r,i)=>{
+    out+='<circle cx="'+x(i)+'" cy="'+y(r[key])+'" r="4" fill="'+cor+'" stroke="var(--card)" stroke-width="2"'+tipAttr(esc(r.tip||r.lbl)+" · "+nome+": "+money(r[key]))+'></circle>';
+    if(i%(rows.length>7?2:1)===0) out+='<text x="'+x(i)+'" y="'+(h-6)+'" text-anchor="middle" font-size="9.5" fill="var(--muted)">'+esc(r.lbl)+'</text>';
+  });
+  const last=rows[rows.length-1];
+  out+='<text x="'+(W-padR)+'" y="'+(y(last[key])-9)+'" text-anchor="end" font-size="10.5" font-weight="650" fill="var(--ink)">'+money(last[key])+'</text>';
+  out+='</svg>';
+  return out;
+}
+
+/* barras horizontais: top categorias */
+function hbars(data, icons, fmt){
+  fmt=fmt||money;
+  if(!data.length) return '<div class="empty">Nada lançado ainda.</div>';
+  const rows=data.slice(0,6), max=Math.max(...rows.map(r=>r.v));
+  const rowH=32, h=rows.length*rowH+8;
+  let out=svgOpen(h);
+  rows.forEach((r,i)=>{
+    const y=i*rowH+4, bw=Math.max(2,(r.v/max)*(W-150));
+    out+='<text x="0" y="'+(y+13)+'" font-size="11" fill="var(--ink)">'+esc(((icons&&icons[r.n])||"•")+" "+r.n.slice(0,18))+'</text>';
+    out+='<path d="'+barPathH(0,y+18,bw,8,4)+'" fill="'+sColor(i)+'"'+tipAttr(r.n+" · "+fmt(r.v))+'></path>';
+    out+='<text x="'+(bw+7)+'" y="'+(y+26)+'" font-size="10.5" font-weight="600" fill="var(--ink-2)">'+fmt(r.v)+'</text>';
+  });
+  return out+'</svg>';
+}
+
+/* colunas simples (ex.: parcelas futuras) */
+function colBars(rows, key, cor, nome){
+  const h=170, padL=42, padR=8, padT=16, padB=26;
+  const iw=W-padL-padR, ih=h-padT-padB;
+  const max=niceMax(Math.max(1,...rows.map(r=>r[key])));
+  const band=iw/rows.length, bw=Math.min(24,band*0.6);
+  let out=svgOpen(h);
+  for(let i=0;i<=3;i++){ const y=padT+ih-ih*i/3;
+    out+='<line x1="'+padL+'" x2="'+(W-padR)+'" y1="'+y+'" y2="'+y+'" stroke="var(--grid)"></line>';
+    out+='<text x="'+(padL-6)+'" y="'+(y+3.5)+'" text-anchor="end" font-size="9.5" fill="var(--muted)">'+short(max*i/3)+'</text>'; }
+  rows.forEach((r,i)=>{
+    const v=Math.max(0,r[key]), bh=v/max*ih, x=padL+band*i+(band-bw)/2, y=padT+ih-bh;
+    out+='<path d="'+barPath(x,y,bw,bh,4)+'" fill="'+cor+'"'+tipAttr(esc(r.tip||r.lbl)+" · "+nome+": "+money(r[key]))+'></path>';
+    if(v>0) out+='<text x="'+(x+bw/2)+'" y="'+(y-5)+'" text-anchor="middle" font-size="9" fill="var(--ink-2)">'+short(v)+'</text>';
+    if(rows.length<=8 || i%2===0)
+      out+='<text x="'+(x+bw/2)+'" y="'+(h-8)+'" text-anchor="middle" font-size="9.5" fill="var(--muted)">'+esc(r.lbl)+'</text>';
+  });
+  return out+'<line x1="'+padL+'" x2="'+(W-padR)+'" y1="'+(padT+ih)+'" y2="'+(padT+ih)+'" stroke="var(--axis)"></line></svg>';
+}
+
+/* tooltip global */
+(function(){
+  const tip=document.getElementById("tip");
+  let hideT=null;
+  function show(e,txt){
+    tip.innerHTML=txt.replace(" · ","<b>").replace(/^([^<]*)<b>/,"<b>$1</b>");
+    tip.innerHTML='<b>'+esc(txt.split(" · ")[0])+'</b>'+esc(txt.split(" · ").slice(1).join(" · "));
+    tip.style.display="block";
+    const p=e.touches?e.touches[0]:e;
+    let x=p.clientX+12, y=p.clientY-40;
+    const r=tip.getBoundingClientRect();
+    if(x+r.width>innerWidth-8) x=innerWidth-r.width-8;
+    if(y<8) y=p.clientY+18;
+    tip.style.left=x+"px"; tip.style.top=y+"px";
+    clearTimeout(hideT); hideT=setTimeout(()=>tip.style.display="none",2600);
+  }
+  function handler(e){
+    const t=e.target.closest?e.target.closest("[data-tip]"):null;
+    if(t){ show(e,t.getAttribute("data-tip")); } else { tip.style.display="none"; }
+  }
+  document.addEventListener("mousemove",handler,{passive:true});
+  document.addEventListener("touchstart",handler,{passive:true});
+})();
+/* ---------------- telas ---------------- */
+const V=document.getElementById("view");
+let tab="dia", curD=0, geral=false, fLugar="todos";
+
+function render(){
+  const ds=dias();
+  if(curD>=ds.length) curD=ds.length-1; if(curD<0) curD=0;
+  document.getElementById("brandName").textContent=db.viagem.titulo||"Roteiro";
+  const lbl=document.getElementById("dLbl");
+  if(tab!=="dia"){ lbl.innerHTML=({lugares:"Lugares para conhecer",grana:"Controle de gastos",prep:"Preparação da viagem",mais:"Ajustes"})[tab]+
+      "<small>"+dCurto(db.viagem.inicio)+" a "+dCurto(db.viagem.fim)+"</small>"; }
+  else if(geral) lbl.innerHTML="Viagem toda<small>toque para voltar ao dia</small>";
+  else lbl.innerHTML=dLabel(ds[curD])+"<small>dia "+(curD+1)+" de "+ds.length+" · toque para ver tudo</small>";
+  [...document.querySelectorAll("#nav button")].forEach(b=>b.setAttribute("aria-selected",b.dataset.tab===tab));
+  V.innerHTML = tab==="dia" ? (geral?renderGeral():renderDia(ds[curD]))
+    : tab==="lugares"?renderLugares() : tab==="grana"?renderGrana()
+    : tab==="prep"?renderPrep() : renderMais();
+  document.getElementById("fab").style.display = (tab==="dia"||tab==="lugares"||tab==="grana")?"grid":"none";
+  V.querySelectorAll("[data-act]").forEach(el=>el.onclick=ev=>{ev.stopPropagation();ACT[el.dataset.act](el.dataset,el);});
+  window.scrollTo({top:0});
+}
+
+/* ===== barra de dias ===== */
+function barraDias(){
+  return '<div class="daynav">'+dias().map((d,i)=>
+    '<button data-act="irDia" data-i="'+i+'" aria-selected="'+(!geral&&i===curD)+'">'+DIAS3[dow(d)]+
+    '<b>'+dNum(d)+'</b></button>').join("")+
+    '<button data-act="verGeral" aria-selected="'+geral+'">tudo<b>📊</b></button></div>';
+}
+
+/* ===== ROTEIRO DO DIA ===== */
+function renderDia(d){
+  const l=ativsDia(d), conf=conflitos(d), s=sol(d), dl=deslocDia(d);
+  const custo=custoDia(d), ocup=l.reduce((s2,a)=>s2+(Number(a.dur)||0),0);
+  let h=barraDias();
+  h+='<div class="card"><div class="hero"><div class="lbl">'+dLabel(d)+'</div>'+
+     '<div class="val">'+money0(custo)+'</div>'+
+     '<div class="delta">'+money(custo/pessoas())+' por pessoa · '+l.length+' atividade(s)</div></div>'+
+     '<div class="sun">'+(s?'<span>🌅 nasce '+s[0]+'</span><span>🌇 põe '+s[1]+'</span>':'')+
+     '<span>⏱️ '+dur(ocup)+' ocupados</span><span>🚗 '+dur(dl.min)+' no trânsito</span></div></div>';
+
+  if(!l.length) h+='<div class="card"><div class="empty">Nenhuma atividade neste dia ainda.<br>Toque no + para criar ou vá em 📍 Lugares e agende um passeio.</div>'+
+    '<button class="btn pri full" data-act="novaAtiv">+ Adicionar atividade</button></div>';
+  else{
+    h+='<ul class="tl">';
+    l.forEach((a,i)=>{
+      const t=TIPOS[a.tipo]||TIPOS.passeio;
+      if(i>0 && ((Number(a.dmin)||0)>0 || (Number(a.dcusto)||0)>0))
+        h+='<div class="desloc">'+(MODOS[a.dmodo]||"🚗")+' <b>'+esc(a.dmodo||"")+'</b> · '+dur(Number(a.dmin)||0)+
+           ((Number(a.dcusto)||0)>0?' · '+money(a.dcusto):'')+'</div>';
+      if(conf[a.id]) h+='<div class="conflito">⚠️ Aperta '+dur(conf[a.id])+': o item anterior + o deslocamento passam deste horário.</div>';
+      h+='<li><div class="hora">'+esc(a.ini)+'<small>'+dur(a.dur)+'</small></div>'+
+         '<div class="pin">'+t.i+'</div>'+
+         '<div class="box'+(a.feito?" feito":"")+'" data-act="editAtiv" data-id="'+a.id+'">'+
+         '<div class="tt"><span>'+esc(a.tit)+'</span><span style="font-weight:650;white-space:nowrap">'+
+           ((Number(a.custo)||0)>0? money(a.custo)+'<small style="display:block;font-size:10px;font-weight:500;color:var(--muted);text-align:right">por pessoa</small>':'')+'</span></div>'+
+         '<div class="meta">'+
+           (a.local?'<span>📍 '+esc(a.local)+'</span>':'')+
+           '<span>'+esc(a.ini)+'–'+toHora(fimDe(a))+'</span>'+
+           '<span>'+t.n+'</span></div>'+
+         (a.nota?'<div class="nota">'+esc(a.nota)+'</div>':'')+
+         '<div class="badges">'+
+           (a.opc?'<span class="pill op">opcional</span>':'')+
+           (a.ing?(a.res?'<span class="pill free">ingresso comprado</span>':'<span class="pill pago">comprar ingresso</span>'):'')+
+           ((Number(a.custo)||0)===0&&(Number(a.dcusto)||0)===0?'<span class="pill free">grátis</span>':'')+
+           '<button class="btn sm" data-act="togFeito" data-id="'+a.id+'">'+(a.feito?"✓ feito":"marcar feito")+'</button>'+
+           (a.local||a.tit?'<a class="pill" target="_blank" rel="noopener" href="'+mapa(a.local||a.tit)+'">🗺️ mapa</a>':'')+
+         '</div></div></li>';
+    });
+    h+='</ul><div class="btnrow"><button class="btn pri" data-act="novaAtiv">+ Atividade</button>'+
+       '<button class="btn" data-act="novoGastoReal" data-data="'+d+'">💸 Lançar gasto real</button></div>';
+  }
+
+  const ht=horasPorTipo(d);
+  if(ht.length) h+='<div class="card"><div class="chead"><h2>Como o dia está dividido</h2></div>'+
+    hbars(ht,ICONES,dur)+'</div>';
+
+  const gs=gastosDia(d);
+  h+='<div class="card"><div class="chead"><h2>💸 Gasto real do dia</h2><span class="sub">'+money(realDia(d))+' de '+money(custo)+' previstos</span></div>';
+  h+=gs.length? '<ul class="list">'+gs.map(g=>'<li class="row" data-act="editGastoReal" data-id="'+g.id+'"><span class="ic">'+
+      (CATIC[g.cat]||"💵")+'</span><span class="mid"><span class="t">'+esc(g.desc)+'</span><span class="s">'+esc(g.cat)+'</span></span>'+
+      '<span class="v">'+money(g.valor)+'</span></li>').join("")+'</ul>'
+    : '<div class="empty">Lance aqui o que gastou de verdade para comparar com o planejado.</div>';
+  h+='<button class="btn full" style="margin-top:10px" data-act="novoGastoReal" data-data="'+d+'">+ Lançar gasto de hoje</button></div>';
+  return h;
+}
+const ICONES={"Praia":"🏖️","Passeio":"🎡","Trilha/mirante":"🥾","Museu":"🏛️","Comida":"🍽️","Compras":"🛍️","Noite":"🍹","Descanso":"😴","Deslocamento":"✈️","Hospedagem":"🏨"};
+const CATIC={"Ingressos":"🎟️","Comida":"🍽️","Transporte":"🚗","Compras":"🛍️","Hospedagem":"🏨","Outros":"➕"};
+
+/* ===== VISÃO GERAL ===== */
+function renderGeral(){
+  const ds=dias(), tot=custoTotal(), pp=tot/pessoas();
+  const rows=serieDias().map(r=>({lbl:dNum(r.d),tip:dLabel(r.d),plan:r.plan,real:r.real}));
+  let h=barraDias();
+  h+='<div class="card"><div class="hero"><div class="lbl">'+db.viagem.titulo+' · '+ds.length+' dias</div>'+
+    '<div class="val">'+money0(pp)+'</div><div class="delta">por pessoa · '+money(tot)+' no total ('+pessoas()+' pessoas)</div></div>'+
+    '<p class="hint">'+dCurto(db.viagem.inicio)+' a '+dCurto(db.viagem.fim)+' · '+db.ativs.length+' atividades planejadas · '+
+    esc(db.viagem.hospedagem||"")+'</p></div>';
+
+  h+='<div class="card"><div class="chead"><h2>Resumo dia a dia</h2></div><ul class="list">'+
+    ds.map((d,i)=>{ const l=ativsDia(d), destaque=l.filter(a=>["passeio","museu","trilha"].includes(a.tipo)).slice(0,2).map(a=>a.tit).join(" · ");
+      return '<li class="row" data-act="irDia" data-i="'+i+'"><span class="ic">'+dNum(d)+'</span>'+
+      '<span class="mid"><span class="t">'+DIAS[dow(d)]+' · '+(destaque||"dia livre")+'</span>'+
+      '<span class="s">'+l.length+' atividades · '+dur(l.reduce((s,a)=>s+(+a.dur||0),0))+' ocupados</span></span>'+
+      '<span class="v">'+money0(custoDia(d))+'</span></li>';}).join("")+'</ul></div>';
+
+  h+='<div class="card"><div class="chead"><h2>Custo por dia</h2><span class="sub">previsto x real</span></div>'+
+    barsGrouped(rows,[{k:"plan",n:"Previsto",c:"var(--ch-in)"},{k:"real",n:"Gasto real",c:"var(--ch-out)"}])+'</div>';
+
+  const tipos={};
+  db.ativs.forEach(a=>{ const k=(TIPOS[a.tipo]||TIPOS.passeio).n; tipos[k]=(tipos[k]||0)+(+a.dur||0); });
+  const ht=Object.entries(tipos).map(([n,v])=>({n,v})).sort((a,b)=>b.v-a.v);
+  h+='<div class="card"><div class="chead"><h2>Onde vai o seu tempo</h2><span class="sub">'+dur(ht.reduce((s,x)=>s+x.v,0))+' planejados</span></div>'+
+    hbars(ht,ICONES,dur)+'</div>';
+
+  const pend=ingressosPendentes();
+  h+='<div class="card"><div class="chead"><h2>🎟️ Ingressos para comprar</h2><span class="sub">'+pend.length+'</span></div>';
+  h+=pend.length? '<ul class="list">'+pend.map(a=>'<li class="row" data-act="editAtiv" data-id="'+a.id+'"><span class="ic">🎟️</span>'+
+     '<span class="mid"><span class="t">'+esc(a.tit)+'</span><span class="s">'+dCurto(a.data)+' · '+esc(a.ini)+'</span></span>'+
+     '<span class="v">'+money(a.custo)+'<small>por pessoa</small></span></li>').join("")+'</ul>'
+    : '<div class="empty">Tudo comprado! 🎉</div>';
+  h+='</div>';
+  return h;
+}
+
+/* ===== LUGARES ===== */
+function renderLugares(){
+  const tipos=["todos"].concat([...new Set(db.lugares.map(l=>l.tipo))]);
+  const ls=db.lugares.filter(l=>fLugar==="todos"||l.tipo===fLugar);
+  const norm=s=>String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9 ]/g," ").replace(/\s+/g," ").trim();
+  const titulos=db.ativs.map(a=>({n:norm(a.tit),d:a.data}));
+  const noRoteiro=nome=>{ const n=norm(nome).split(" ").slice(0,3).join(" ");
+    return titulos.some(t=>t.n.indexOf(n)>-1||n.indexOf(t.n)>-1); };
+  let h='<div class="seg" style="margin-bottom:12px">'+tipos.map(t=>
+    '<button data-act="segLugar" data-k="'+t+'" aria-selected="'+(fLugar===t)+'">'+
+    (t==="todos"?"Todos":(TIPOS[t]?TIPOS[t].i+" "+TIPOS[t].n:t))+'</button>').join("")+'</div>';
+  h+='<div class="card"><div class="chead"><h2>📍 '+ls.length+' lugares</h2><span class="sub">toque para agendar</span></div>';
+  h+=ls.map(l=>{
+    const ag=noRoteiro(l.nome);
+    return '<div class="lugar" data-act="verLugar" data-id="'+l.id+'"><span class="ic">'+((TIPOS[l.tipo]||TIPOS.passeio).i)+'</span>'+
+    '<span class="mid"><span class="t">'+esc(l.nome)+(ag?' <span class="pill free">no roteiro</span>':'')+'</span>'+
+    '<span class="s">'+esc(l.bairro)+' · '+esc(l.horario)+'</span>'+
+    '<span class="d">'+esc(l.dica)+'</span>'+
+    '<span class="s" style="margin-top:5px">⏱️ '+esc(l.tempo)+' &nbsp;·&nbsp; 💵 '+esc(l.preco)+'</span></span></div>';}).join("");
+  h+='<button class="btn pri full" style="margin-top:12px" data-act="novoLugar">+ Adicionar lugar</button></div>';
+  h+='<div class="card"><div class="chead"><h2>Dica</h2></div><p class="hint" style="margin:0">'+
+    'Toque em um lugar para ver os detalhes e mandar direto para um dia do roteiro — ele já entra com horário, duração e preço preenchidos.</p></div>';
+  return h;
+}
+
+/* ===== GRANA ===== */
+function renderGrana(){
+  const tot=custoTotal(), pp=tot/pessoas(), teto=Number(db.viagem.orcamentoPessoa)||0;
+  const semOpc=custoTotalSemOpc()/pessoas();
+  const real=realTotal(), cats=custoPorCategoria(), catsReal=realPorCategoria();
+  const pct=teto>0?Math.min(150,pp/teto*100):0;
+  const cls=pct>=100?"d":pct>=85?"w":"";
+  let h='<div class="card"><div class="hero"><div class="lbl">Previsto por pessoa</div>'+
+    '<div class="val '+(teto&&pp>teto?"neg":"pos")+'">'+money(pp)+'</div>'+
+    '<div class="delta">'+(teto?'de um teto de '+money(teto):'sem teto definido')+' · '+money(tot)+' no total</div></div>';
+  if(teto>0){ h+='<div class="meter '+cls+'"><i style="width:'+Math.min(100,pct)+'%"></i></div>'+
+    '<p class="hint">'+(pp>teto
+      ? 'Está <b style="color:var(--crit)">'+money(pp-teto)+'</b> acima do teto. Cortando os itens marcados como <b>opcionais</b> você fica em '+money(semOpc)+'.'
+      : 'Sobram <b>'+money(teto-pp)+'</b> por pessoa de folga — dá para um jantar especial ou um passeio extra.')+'</p>'; }
+  h+='</div>';
+
+  h+='<div class="tiles">'+
+    tile("🎟️ Ingressos",money((cats.find(c=>c.n==="Ingressos")||{v:0}).v),"total do casal")+
+    tile("🍽️ Comida",money((cats.find(c=>c.n==="Comida")||{v:0}).v),"total do casal")+
+    tile("🚗 Transporte",money((cats.find(c=>c.n==="Transporte")||{v:0}).v),"Uber, metrô e VLT")+
+    tile("💸 Já gastou",money(real),db.gastos.length+" lançamento(s)")+
+    '</div>';
+
+  h+='<div class="card"><div class="chead"><h2>Para onde vai o dinheiro</h2><span class="sub">planejado</span></div>'+
+    donut(cats,"Total previsto")+'</div>';
+
+  const rows=serieDias().map(r=>({lbl:dNum(r.d),tip:dLabel(r.d),plan:r.plan,real:r.real}));
+  h+='<div class="card"><div class="chead"><h2>Previsto x gasto real</h2><span class="sub">por dia</span></div>'+
+    barsGrouped(rows,[{k:"plan",n:"Previsto",c:"var(--ch-in)"},{k:"real",n:"Real",c:"var(--ch-out)"}])+'</div>';
+
+  const opc=db.ativs.filter(a=>a.opc);
+  if(opc.length){
+    const eco=r2(opc.reduce((s,a)=>s+custoAtiv(a),0));
+    h+='<div class="card"><div class="chead"><h2>✂️ Onde cortar se precisar</h2><span class="sub">economiza '+money(eco/pessoas())+'/pessoa</span></div><ul class="list">'+
+      opc.map(a=>'<li class="row" data-act="editAtiv" data-id="'+a.id+'"><span class="ic">'+((TIPOS[a.tipo]||TIPOS.passeio).i)+'</span>'+
+      '<span class="mid"><span class="t">'+esc(a.tit)+'</span><span class="s">'+dCurto(a.data)+'</span></span>'+
+      '<span class="v">'+money(custoAtiv(a)/pessoas())+'<small>por pessoa</small></span></li>').join("")+'</ul></div>';
+  }
+
+  h+='<div class="card"><div class="chead"><h2>💸 Gastos reais</h2><span class="sub">'+money(real)+'</span></div>';
+  h+=db.gastos.length? '<ul class="list">'+db.gastos.slice().sort((a,b)=>b.data.localeCompare(a.data)).map(g=>
+      '<li class="row" data-act="editGastoReal" data-id="'+g.id+'"><span class="ic">'+(CATIC[g.cat]||"💵")+'</span>'+
+      '<span class="mid"><span class="t">'+esc(g.desc)+'</span><span class="s">'+dCurto(g.data)+' · '+esc(g.cat)+'</span></span>'+
+      '<span class="v">'+money(g.valor)+'</span></li>').join("")+'</ul>'
+    : '<div class="empty">Durante a viagem, lance aqui o que gastar de verdade.</div>';
+  h+='<button class="btn pri full" style="margin-top:12px" data-act="novoGastoReal">+ Lançar gasto</button></div>';
+  if(catsReal.length) h+='<div class="card"><div class="chead"><h2>Gasto real por categoria</h2></div>'+hbars(catsReal,CATIC)+'</div>';
+  return h;
+}
+function tile(lbl,val,sub){ return '<div class="tile"><div class="lbl">'+lbl+'</div><div class="val">'+val+'</div><div class="sub">'+esc(sub)+'</div></div>'; }
+
+/* ===== PREPARAÇÃO ===== */
+function renderPrep(){
+  const grupos={}; db.check.forEach(c=>{ (grupos[c.g]=grupos[c.g]||[]).push(c); });
+  const ok=db.check.filter(c=>c.ok).length, tt=db.check.length;
+  let h='<div class="card"><div class="hero"><div class="lbl">Checklist da viagem</div>'+
+    '<div class="val">'+ok+'/'+tt+'</div><div class="delta">itens prontos</div></div>'+
+    '<div class="meter"><i style="width:'+(tt?ok/tt*100:0)+'%"></i></div></div>';
+
+  Object.keys(grupos).forEach(g=>{
+    h+='<div class="card"><div class="chead"><h2>'+esc(g)+'</h2><span class="sub">'+grupos[g].filter(c=>c.ok).length+'/'+grupos[g].length+'</span></div><ul class="list">'+
+      grupos[g].map(c=>'<li class="row wrap" data-act="togCheck" data-id="'+c.id+'"><span class="ic">'+(c.ok?"✅":"⬜")+'</span>'+
+      '<span class="mid"><span class="t" style="'+(c.ok?"opacity:.6;text-decoration:line-through":"")+'">'+esc(c.t)+'</span></span>'+
+      '<button class="btn sm" data-act="delCheck" data-id="'+c.id+'">✕</button></li>').join("")+'</ul>'+
+      '<button class="btn full" style="margin-top:10px" data-act="novoCheck" data-g="'+esc(g)+'">+ Item em '+esc(g)+'</button></div>';
+  });
+  h+='<div class="btnrow" style="margin-bottom:12px"><button class="btn pri full" data-act="novoCheck">+ Novo item da checklist</button></div>';
+
+  h+='<div class="card"><div class="chead"><h2>🌤️ Rio em setembro</h2></div>'+
+    '<div class="kv"><span>Temperatura</span><b>18 °C a 27 °C</b></div>'+
+    '<div class="kv"><span>Água do mar</span><b>~22 °C (fria de manhã)</b></div>'+
+    '<div class="kv"><span>Chuva</span><b>moderada, ~68 mm no mês</b></div>'+
+    '<div class="kv"><span>Sol nasce / se põe</span><b>~06h00 / ~17h50</b></div>'+
+    '<p class="hint">Transição inverno-primavera: dias de sol alternados com nublado. Leve blusa leve — à noite cai para uns 18 °C.</p></div>';
+
+  h+='<div class="card"><div class="chead"><h2>🛟 Bandeiras na praia</h2></div>'+
+    '<div class="kv"><span>🟢 Verde</span><b>mar seguro</b></div>'+
+    '<div class="kv"><span>🟡 Amarela</span><b>atenção, correnteza</b></div>'+
+    '<div class="kv"><span>🔴 Vermelha</span><b>proibido entrar</b></div>'+
+    '<p class="hint">Setembro tem ressacas com frequência. Respeite a bandeira e entre no mar sempre perto de um posto de guarda-vidas.</p></div>';
+
+  h+='<div class="card"><div class="chead"><h2>🎓 Meia-entrada de estudante</h2></div>'+
+    '<div class="kv"><span>Documento que vale</span><b>CIE/DNE (UNE/UBES) ou ID Jovem</b></div>'+
+    '<div class="kv"><span>Cristo pelas Paineiras</span><b>exige a CNIE</b></div>'+
+    '<div class="kv"><span>Jardim Botânico</span><b>aceita comprovante de matrícula</b></div>'+
+    '<div class="kv"><span>Bonde de Santa Teresa</span><b>não tem meia · R$ 20</b></div>'+
+    '<p class="hint">A lei reserva 40% dos ingressos para meia-entrada — comprando online e antecipado vocês garantem o desconto. Levem a carteirinha física ou no app, junto com um documento com foto.</p></div>';
+
+  h+='<div class="card"><div class="chead"><h2>🔒 Segurança no dia a dia</h2></div>'+
+    ['Na praia leve o mínimo: nada de documento original, relógio ou joia.',
+     'Celular fora de vista no calçadão, principalmente ao entardecer.',
+     'Levou só o cartão? Deixe um cartão reserva no hotel.',
+     'De noite, prefira Uber/99 mesmo em trajetos curtos.',
+     'Trilha: só de dia, nunca sozinho, e volte antes do fim da tarde.',
+     'Na Lapa e em Santa Teresa, peça o carro na porta do bar.'].map(t=>'<div class="kv"><span>'+t+'</span></div>').join("")+'</div>';
+
+  h+='<div class="card"><div class="chead"><h2>🚇 Transporte no Rio</h2></div>'+
+    '<div class="kv"><span>Metrô (tarifa 2026)</span><b>R$ 8,20</b></div>'+
+    '<div class="kv"><span>VLT no Centro</span><b>~R$ 5,00</b></div>'+
+    '<div class="kv"><span>Uber Copacabana → Centro</span><b>~R$ 45-55</b></div>'+
+    '<div class="kv"><span>Uber Copacabana → Urca</span><b>~R$ 30</b></div>'+
+    '<div class="kv"><span>Uber Copacabana → Cosme Velho</span><b>~R$ 45</b></div>'+
+    '<div class="kv"><span>Estação de metrô mais perto</span><b>Cantagalo (~10 min a pé)</b></div>'+
+    '<p class="hint">Cantagalo e General Osório te levam ao Centro sem trânsito. Para a Urca e Santa Teresa não tem metrô: vá de app.</p></div>';
+
+  h+='<div class="card"><div class="chead"><h2>☎️ Telefones úteis</h2></div>'+
+    '<div class="kv"><span>Emergência / SAMU</span><b>192</b></div>'+
+    '<div class="kv"><span>Polícia Militar</span><b>190</b></div>'+
+    '<div class="kv"><span>Bombeiros / salvamento</span><b>193</b></div>'+
+    '<div class="kv"><span>Delegacia do Turista (Leblon)</span><b>(21) 2332-2924</b></div>'+
+    '<div class="kv"><span>Sua hospedagem</span><b>'+esc(db.viagem.hospedagem||"—")+'</b></div></div>';
+  return h;
+}
+
+/* ===== MAIS ===== */
+function renderMais(){
+  const v=db.viagem;
+  let h='<div class="card"><div class="chead"><h2>✈️ Dados da viagem</h2></div>'+
+    '<div class="f"><label>Título</label><input id="cfgTit" value="'+esc(v.titulo)+'"></div>'+
+    '<div class="f2"><div class="f"><label>Chegada</label><input id="cfgIni" type="date" value="'+v.inicio+'"></div>'+
+    '<div class="f"><label>Volta</label><input id="cfgFim" type="date" value="'+v.fim+'"></div></div>'+
+    '<div class="f2"><div class="f"><label>Quantas pessoas</label><input id="cfgPes" type="text" inputmode="numeric" value="'+v.pessoas+'"></div>'+
+    '<div class="f"><label>Teto por pessoa (R$)</label><input id="cfgOrc" type="text" inputmode="decimal" value="'+v.orcamentoPessoa+'"></div></div>'+
+    '<div class="f"><label>Hospedagem</label><input id="cfgHosp" value="'+esc(v.hospedagem||"")+'"></div>'+
+    '<div class="f"><label>Tema</label><select id="cfgTema">'+["auto","claro","escuro"].map(t=>
+      '<option value="'+t+'" '+(v.tema===t?"selected":"")+'>'+t+'</option>').join("")+'</select></div>'+
+    '<div class="f"><label>Anotações da viagem</label><textarea id="cfgNotas" rows="4" placeholder="Reservas, códigos, contatos, ideias...">'+esc(db.notas||"")+'</textarea></div>'+
+    '<button class="btn pri full" style="margin-top:12px" data-act="salvarCfg">Salvar</button></div>';
+
+  h+='<div class="card"><div class="chead"><h2>☁️ Backup</h2></div>'+
+    '<p class="hint" style="margin-bottom:12px">O roteiro fica salvo só neste aparelho. Baixe o backup para levar para outro celular ou para o computador.</p>'+
+    '<div class="btnrow"><button class="btn pri" data-act="expJson">⬇️ Baixar backup</button>'+
+    '<button class="btn" data-act="impJson">⬆️ Importar</button>'+
+    '<button class="btn" data-act="expTxt">📄 Roteiro em texto</button></div>'+
+    '<div class="btnrow" style="margin-top:14px"><button class="btn dan" data-act="resetRot">↩️ Restaurar roteiro sugerido</button>'+
+    '<button class="btn dan" data-act="zerarTudo">🗑️ Apagar tudo</button></div></div>';
+
+  h+='<div class="card"><div class="chead"><h2>ℹ️ Sobre os preços</h2></div>'+
+    '<p class="hint" style="margin:0">Valores de ingressos conferidos em agosto de 2026 nos sites oficiais. Preços de comida, Uber e passeios são estimativas — tudo é editável. Confirme os horários dos museus perto da data: eles mudam com frequência.</p></div>';
+  return h;
+}
+/* ---------------- formulários ---------------- */
+const SH=document.getElementById("sheet"), PN=document.getElementById("sheetPn");
+function closeSheet(){ SH.classList.remove("on"); }
+SH.querySelector(".bd").onclick=closeSheet;
+function fieldHtml(f,v){
+  const val=v==null?"":v;
+  if(f.t==="check") return '<label class="chk"><input type="checkbox" data-k="'+f.k+'" '+(val?"checked":"")+'> '+f.l+'</label>';
+  let inp="";
+  if(f.t==="select") inp='<select data-k="'+f.k+'">'+f.opts.map(o=>{const ov=o.v!==undefined?o.v:o, ol=o.l!==undefined?o.l:o;
+      return '<option value="'+esc(ov)+'" '+(String(ov)===String(val)?"selected":"")+'>'+esc(ol)+'</option>';}).join("")+'</select>';
+  else if(f.t==="textarea") inp='<textarea data-k="'+f.k+'" rows="3" placeholder="'+esc(f.ph||"")+'">'+esc(val)+'</textarea>';
+  else if(f.t==="number") inp='<input data-k="'+f.k+'" data-num="1" type="text" inputmode="decimal" autocomplete="off" value="'+
+      esc(val===""?"":String(val).replace(".",","))+'" placeholder="'+esc(f.ph||"0")+'">';
+  else inp='<input data-k="'+f.k+'" type="'+(f.t||"text")+'" value="'+esc(val)+'" placeholder="'+esc(f.ph||"")+'">';
+  return '<div class="f"><label>'+f.l+'</label>'+inp+(f.hint?'<p class="hint">'+f.hint+'</p>':'')+'</div>';
+}
+function openSheet(cfg){
+  const rows=[]; let buf=[];
+  cfg.fields.forEach(f=>{
+    if(f.half){ buf.push(f); if(buf.length===2){ rows.push('<div class="f2">'+buf.map(x=>fieldHtml(x,x.v)).join("")+'</div>'); buf=[]; } }
+    else { if(buf.length){ rows.push('<div class="f2">'+buf.map(x=>fieldHtml(x,x.v)).join("")+'</div>'); buf=[]; } rows.push(fieldHtml(f,f.v)); }
+  });
+  if(buf.length) rows.push('<div class="f2">'+buf.map(x=>fieldHtml(x,x.v)).join("")+'</div>');
+  PN.innerHTML='<div class="grab"></div><h3>'+cfg.title+'</h3>'+(cfg.sub?'<p class="hint">'+cfg.sub+'</p>':'')+
+    (cfg.html||"")+rows.join("")+(cfg.calc?'<div class="calcout" id="calcout"></div>':"")+
+    '<div class="btnrow" style="margin-top:16px">'+
+    (cfg.onSave?'<button class="btn pri" style="flex:1" id="shSave">'+(cfg.saveLabel||"Salvar")+'</button>':'')+
+    (cfg.extra?'<button class="btn" id="shExtra">'+cfg.extra.label+'</button>':'')+
+    (cfg.onDelete?'<button class="btn dan" id="shDel">Excluir</button>':"")+
+    '<button class="btn" id="shCancel">Fechar</button></div>';
+  SH.classList.add("on");
+  const upd=()=>{ if(cfg.calc) document.getElementById("calcout").innerHTML=cfg.calc(vals()); };
+  PN.querySelectorAll("[data-k]").forEach(el=>el.addEventListener("input",upd)); upd();
+  if(cfg.onSave) document.getElementById("shSave").onclick=()=>{ const v=vals();
+    if(cfg.validate){ const e=cfg.validate(v); if(e){ toast(e); return; } }
+    cfg.onSave(v); save(); closeSheet(); render(); };
+  if(cfg.extra) document.getElementById("shExtra").onclick=()=>cfg.extra.run(vals());
+  document.getElementById("shCancel").onclick=closeSheet;
+  if(cfg.onDelete) document.getElementById("shDel").onclick=()=>{ if(confirm("Excluir este item?")){ cfg.onDelete(); save(); closeSheet(); render(); } };
+}
+function vals(){ const o={};
+  PN.querySelectorAll("[data-k]").forEach(el=>{ o[el.dataset.k]= el.type==="checkbox"? el.checked : (el.dataset.num? parseNum(el.value) : el.value); });
+  return o; }
+const tipoOpts=Object.keys(TIPOS).map(k=>({v:k,l:TIPOS[k].i+" "+TIPOS[k].n}));
+const modoOpts=Object.keys(MODOS).map(k=>({v:k,l:MODOS[k]+" "+k}));
+const diaOpts=()=>dias().map(d=>({v:d,l:dLabel(d)}));
+
+function formAtiv(a,dataPad,pre){
+  const e=!!a, base=a||pre||{};
+  openSheet({
+    title:e?"Editar atividade":"Nova atividade",
+    sub:e?"Tudo aqui é editável — horário, duração, custo e deslocamento.":"",
+    fields:[
+      {k:"tit",l:"O que é",v:base.tit||"",ph:"Ex.: Bondinho do Pão de Açúcar"},
+      {k:"tipo",l:"Tipo",t:"select",opts:tipoOpts,v:base.tipo||"passeio",half:true},
+      {k:"data",l:"Dia",t:"select",opts:diaOpts(),v:base.data||dataPad||dias()[curD],half:true},
+      {k:"ini",l:"Começa às",t:"time",v:base.ini||"09:00",half:true},
+      {k:"durh",l:"Duração (min)",t:"number",v:base.dur||60,half:true},
+      {k:"local",l:"Onde",v:base.local||"",ph:"Bairro ou endereço"},
+      {k:"custo",l:"Custo por pessoa (R$)",t:"number",v:base.custo||0,half:true},
+      {k:"dmodo",l:"Como chega",t:"select",opts:modoOpts,v:base.dmodo||"a pé",half:true},
+      {k:"dmin",l:"Deslocamento (min)",t:"number",v:base.dmin||0,half:true},
+      {k:"dcusto",l:"Custo do trajeto (R$ total)",t:"number",v:base.dcusto||0,half:true},
+      {k:"nota",l:"Observações",t:"textarea",v:base.nota||"",ph:"Horário de funcionamento, dica, telefone..."},
+      {k:"ing",l:"Precisa comprar ingresso",t:"check",v:!!base.ing},
+      {k:"res",l:"Ingresso já comprado",t:"check",v:!!base.res},
+      {k:"opc",l:"É opcional (dá para cortar)",t:"check",v:!!base.opc},
+      {k:"feito",l:"Já fiz",t:"check",v:!!base.feito}
+    ],
+    calc:v=>{ const fim=toHora(toMin(v.ini)+(+v.durh||0));
+      const tot=r2((+v.custo||0)*pessoas()+(+v.dcusto||0));
+      return "Vai das <b>"+v.ini+"</b> às <b>"+fim+"</b> · custo total para "+pessoas()+" pessoa(s): <b>"+money(tot)+"</b>"+
+        ((+v.dmin||0)>0?" · com "+dur(+v.dmin)+" de deslocamento":""); },
+    validate:v=>(!v.tit?"Dê um nome para a atividade.":null),
+    onSave:v=>{ const o={tit:v.tit,tipo:v.tipo,data:v.data,ini:v.ini,dur:+v.durh||0,local:v.local,custo:+v.custo||0,
+        dmodo:v.dmodo,dmin:+v.dmin||0,dcusto:+v.dcusto||0,nota:v.nota,ing:!!v.ing,res:!!v.res,opc:!!v.opc,feito:!!v.feito};
+      if(e) Object.assign(a,o); else db.ativs.push(Object.assign({id:uid()},o));
+      const i=dias().indexOf(v.data); if(i>=0){ curD=i; geral=false; tab="dia"; }
+      toast(e?"Atividade atualizada":"Adicionada ao roteiro"); },
+    onDelete:e?()=>{ db.ativs=db.ativs.filter(x=>x.id!==a.id); }:null
+  });
+}
+function verLugar(l){
+  openSheet({
+    title:(TIPOS[l.tipo]||TIPOS.passeio).i+" "+l.nome,
+    sub:l.bairro,
+    html:'<div class="kv"><span>Horário</span><b>'+esc(l.horario)+'</b></div>'+
+         '<div class="kv"><span>Preço</span><b>'+esc(l.preco)+'</b></div>'+
+         '<div class="kv"><span>Tempo sugerido</span><b>'+esc(l.tempo)+'</b></div>'+
+         '<div class="okbox">'+esc(l.dica)+'</div>'+
+         '<a class="btn full" style="margin-top:12px" target="_blank" rel="noopener" href="'+mapa(l.mapa||l.nome)+'">🗺️ Abrir no Google Maps</a>',
+    fields:[],
+    saveLabel:"📅 Agendar no roteiro",
+    onSave:()=>{},
+    extra:null
+  });
+  /* troca o comportamento do botão principal */
+  document.getElementById("shSave").onclick=()=>{ closeSheet(); agendarLugar(l); };
+  const del=document.createElement("button");
+  del.className="btn"; del.textContent="✏️ Editar lugar";
+  del.onclick=()=>{ closeSheet(); formLugar(l); };
+  document.querySelector("#sheetPn .btnrow").insertBefore(del,document.getElementById("shCancel"));
+}
+function agendarLugar(l){
+  const precoNum=parseNum((String(l.preco).match(/\d+[\d.,]*/)||["0"])[0]);
+  const tempoMin=(()=>{ const s=String(l.tempo); const h=s.match(/(\d+)\s*h/); const m=s.match(/(\d+)\s*min/);
+    if(s.indexOf("meio dia")>-1) return 300; return (h?+h[1]*60:0)+(m?+m[1]:0)||90; })();
+  formAtiv(null,dias()[curD],{tit:l.nome,tipo:l.tipo,local:l.bairro,custo:precoNum,dur:tempoMin,nota:l.horario+" · "+l.dica,
+    dmodo:"uber",dmin:20,dcusto:35,ing:precoNum>0});
+}
+function formLugar(l){
+  const e=!!l;
+  openSheet({ title:e?"Editar lugar":"Novo lugar",
+    fields:[
+      {k:"nome",l:"Nome",v:e?l.nome:"",ph:"Ex.: Museu do Amanhã"},
+      {k:"tipo",l:"Tipo",t:"select",opts:tipoOpts,v:e?l.tipo:"passeio",half:true},
+      {k:"bairro",l:"Bairro",v:e?l.bairro:"",half:true},
+      {k:"horario",l:"Horário de funcionamento",v:e?l.horario:"",ph:"Ex.: Ter a dom, 10h-18h",half:true},
+      {k:"preco",l:"Preço",v:e?l.preco:"",ph:"Ex.: R$ 40 (meia R$ 20)",half:true},
+      {k:"tempo",l:"Tempo sugerido",v:e?l.tempo:"",ph:"Ex.: 2h",half:true},
+      {k:"mapa",l:"Buscar no mapa como",v:e?(l.mapa||""):"",ph:"Nome para o Google Maps",half:true},
+      {k:"dica",l:"Dica",t:"textarea",v:e?l.dica:""}],
+    validate:v=>(!v.nome?"Dê um nome ao lugar.":null),
+    onSave:v=>{ if(e) Object.assign(l,v); else db.lugares.push(Object.assign({id:uid()},v)); toast("Salvo"); },
+    onDelete:e?()=>{ db.lugares=db.lugares.filter(x=>x.id!==l.id); }:null });
+}
+function formGastoReal(g,dataPad){
+  const e=!!g;
+  openSheet({ title:e?"Editar gasto":"Gasto real",
+    sub:"Use durante a viagem para comparar com o planejado.",
+    fields:[
+      {k:"desc",l:"O que foi",v:e?g.desc:"",ph:"Ex.: Almoço no quiosque"},
+      {k:"valor",l:"Valor (R$)",t:"number",v:e?g.valor:"",half:true},
+      {k:"data",l:"Dia",t:"select",opts:diaOpts(),v:e?g.data:(dataPad||dias()[curD]),half:true},
+      {k:"cat",l:"Categoria",t:"select",opts:CATG,v:e?g.cat:"Comida"}],
+    validate:v=>(!v.valor?"Informe o valor.":null),
+    onSave:v=>{ if(e) Object.assign(g,v); else db.gastos.push(Object.assign({id:uid()},v)); toast("Lançado"); },
+    onDelete:e?()=>{ db.gastos=db.gastos.filter(x=>x.id!==g.id); }:null });
+}
+function formCheck(c,grupo){
+  const e=!!c;
+  const gs=[...new Set(db.check.map(x=>x.g))];
+  openSheet({ title:e?"Editar item":"Novo item da checklist",
+    fields:[
+      {k:"t",l:"Item",v:e?c.t:"",ph:"Ex.: Levar caderneta de vacinação"},
+      {k:"g",l:"Grupo",t:"select",opts:gs.concat(gs.indexOf("Outros")<0?["Outros"]:[]),v:e?c.g:(grupo||gs[0]||"Outros")}],
+    validate:v=>(!v.t?"Escreva o item.":null),
+    onSave:v=>{ if(e) Object.assign(c,v); else db.check.push({id:uid(),t:v.t,g:v.g,ok:false}); },
+    onDelete:e?()=>{ db.check=db.check.filter(x=>x.id!==c.id); }:null });
+}
+
+/* ---------------- ações ---------------- */
+const ACT={
+  irDia:(d)=>{ curD=+d.i; geral=false; tab="dia"; render(); },
+  verGeral:()=>{ geral=true; tab="dia"; render(); },
+  segLugar:(d)=>{ fLugar=d.k; render(); },
+  novaAtiv:()=>formAtiv(null,dias()[curD]),
+  editAtiv:(d)=>{ const a=db.ativs.find(x=>x.id===d.id); if(a) formAtiv(a); },
+  togFeito:(d)=>{ const a=db.ativs.find(x=>x.id===d.id); a.feito=!a.feito; save(); render(); },
+  verLugar:(d)=>{ const l=db.lugares.find(x=>x.id===d.id); if(l) verLugar(l); },
+  novoLugar:()=>formLugar(),
+  novoGastoReal:(d)=>formGastoReal(null,d&&d.data),
+  editGastoReal:(d)=>formGastoReal(db.gastos.find(x=>x.id===d.id)),
+  togCheck:(d)=>{ const c=db.check.find(x=>x.id===d.id); c.ok=!c.ok; save(); render(); },
+  delCheck:(d)=>{ db.check=db.check.filter(x=>x.id!==d.id); save(); render(); },
+  novoCheck:(d)=>formCheck(null,d&&d.g),
+  salvarCfg:()=>{
+    const v=db.viagem;
+    v.titulo=document.getElementById("cfgTit").value||"Viagem";
+    v.inicio=document.getElementById("cfgIni").value||v.inicio;
+    v.fim=document.getElementById("cfgFim").value||v.fim;
+    v.pessoas=Math.max(1,parseNum(document.getElementById("cfgPes").value)||1);
+    v.orcamentoPessoa=parseNum(document.getElementById("cfgOrc").value);
+    v.hospedagem=document.getElementById("cfgHosp").value;
+    v.tema=document.getElementById("cfgTema").value;
+    db.notas=document.getElementById("cfgNotas").value;
+    aplicaTema(); save(); toast("Salvo"); render(); },
+  expJson:()=>baixar("roteiro-rio-"+hoje()+".json",JSON.stringify(db,null,1),"application/json"),
+  impJson:()=>{ const i=document.createElement("input"); i.type="file"; i.accept=".json,application/json";
+    i.onchange=()=>{ const f=i.files[0]; if(!f) return; const r=new FileReader();
+      r.onload=()=>{ try{ const d=JSON.parse(r.result); if(!d.viagem) throw 0;
+        if(confirm("Substituir o roteiro atual pelo backup?")){ store.set(KEY,JSON.stringify(d)); db=load(); aplicaTema(); render(); toast("Backup restaurado"); } }
+        catch(e){ toast("Arquivo inválido"); } };
+      r.readAsText(f); }; i.click(); },
+  expTxt:()=>{
+    let t=db.viagem.titulo.toUpperCase()+" — "+dCurto(db.viagem.inicio)+" a "+dCurto(db.viagem.fim)+"\n"+
+      "Hospedagem: "+(db.viagem.hospedagem||"-")+"\n"+
+      "Previsto: "+money(custoTotal())+" ("+money(custoTotal()/pessoas())+" por pessoa)\n";
+    dias().forEach(d=>{
+      t+="\n=== "+dLabel(d).toUpperCase()+" — "+money(custoDia(d))+" ===\n";
+      ativsDia(d).forEach(a=>{
+        t+=a.ini+"-"+toHora(fimDe(a))+"  "+a.tit+(a.custo?"  ("+money(a.custo)+"/pessoa)":"")+(a.opc?"  [opcional]":"")+"\n";
+        if(a.local) t+="        local: "+a.local+"\n";
+        if(a.dmin) t+="        chegar de "+a.dmodo+" ("+dur(a.dmin)+(a.dcusto?", "+money(a.dcusto):"")+")\n";
+        if(a.nota) t+="        obs: "+a.nota+"\n";
+      });
+    });
+    baixar("roteiro-rio.txt",t,"text/plain"); },
+  resetRot:()=>{ if(!confirm("Isso apaga as suas alterações no roteiro e volta ao sugerido. Continuar?")) return;
+    db.ativs=roteiroPadrao(); save(); toast("Roteiro restaurado"); render(); },
+  zerarTudo:()=>{ if(!confirm("Apagar TUDO (roteiro, lugares, gastos e checklist)?")) return;
+    db=seed(); save(); render(); toast("Tudo apagado"); }
+};
+function baixar(nome,conteudo,tipo){
+  try{ const b=new Blob([conteudo],{type:tipo+";charset=utf-8"}), u=URL.createObjectURL(b);
+    const a=document.createElement("a"); a.href=u; a.download=nome; document.body.appendChild(a); a.click();
+    setTimeout(()=>{URL.revokeObjectURL(u);a.remove();},400); toast("Arquivo gerado: "+nome);
+  }catch(e){ toast("Não foi possível baixar aqui"); }
+}
+
+/* ---------------- navegação ---------------- */
+function aplicaTema(){ const t=db.viagem.tema||"auto";
+  if(t==="claro") document.documentElement.dataset.theme="light";
+  else if(t==="escuro") document.documentElement.dataset.theme="dark";
+  else delete document.documentElement.dataset.theme; }
+document.getElementById("nav").onclick=e=>{ const b=e.target.closest("button"); if(!b) return;
+  tab=b.dataset.tab; if(tab==="dia") geral=false; render(); };
+document.getElementById("dPrev").onclick=()=>{ tab="dia"; geral=false; curD=Math.max(0,curD-1); render(); };
+document.getElementById("dNext").onclick=()=>{ tab="dia"; geral=false; curD=Math.min(dias().length-1,curD+1); render(); };
+document.getElementById("dLbl").onclick=()=>{ tab="dia"; geral=!geral; render(); };
+document.getElementById("btnTheme").onclick=()=>{ const o=["auto","claro","escuro"], i=o.indexOf(db.viagem.tema||"auto");
+  db.viagem.tema=o[(i+1)%3]; aplicaTema(); save(); toast("Tema: "+db.viagem.tema); };
+document.getElementById("btnBackup").onclick=()=>{ tab="mais"; render(); };
+document.getElementById("fab").onclick=()=>{
+  if(tab==="lugares") formLugar();
+  else if(tab==="grana") formGastoReal();
+  else formAtiv(null,dias()[curD]);
+};
+document.addEventListener("keydown",e=>{ if(e.key==="Escape") closeSheet(); });
+curD=diaAtualIdx();
+aplicaTema();
+render();
+if("serviceWorker" in navigator && location.protocol.startsWith("http")){
+  window.addEventListener("load",()=>{ navigator.serviceWorker.register("sw.js").catch(()=>{}); });
+}
+</script>
+</body>
+</html>
